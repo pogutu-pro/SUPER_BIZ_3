@@ -1,0 +1,702 @@
+[
+  {
+    "id": "pc-1",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "2025 TikTok Kenya #1 song 'Pungulu' by?",
+    "choices": [
+      "Willy Paul",
+      "Angry Panda Clan",
+      "Khaligraph Jones",
+      "Savara"
+    ],
+    "answer": "Angry Panda Clan",
+    "explanation": "Pungulu dominated Kenyan TikTok charts throughout 2025. [web:74]"
+  },
+  {
+    "id": "pc-2",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "'Keki' 2025 gospel-street fusion hit by?",
+    "choices": [
+      "Nviiri & Savara",
+      "Willy Paul & Bahati",
+      "Wakadinali & Maandy",
+      "Ethic & Sailors"
+    ],
+    "answer": "Willy Paul & Bahati",
+    "explanation": "Massive crossover hit blending gospel and street vibes. [web:74]"
+  },
+  {
+    "id": "pc-3",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Savara's viral Luo banger 'Sianda' peaked at what Spotify Kenya position?",
+    "choices": [
+      "#1",
+      "#3",
+      "#5",
+      "#7"
+    ],
+    "answer": "#1",
+    "explanation": "Sianda held #1 for 8 consecutive weeks in 2025. [web:74]"
+  },
+  {
+    "id": "pc-4",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Khaligraph Jones 2025 drill project?",
+    "choices": [
+      "Khali Cartel 4",
+      "Khali Cartel 5",
+      "Drill Kings",
+      "Street Poet"
+    ],
+    "answer": "Khali Cartel 5",
+    "explanation": "Continued drill dominance with Khali Cartel series. [web:74]"
+  },
+  {
+    "id": "pc-5",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Maandy's 2025 black tax anthem?",
+    "choices": [
+      "Kamini",
+      "Tuma Madoo",
+      "Kionjo",
+      "Chizi"
+    ],
+    "answer": "Tuma Madoo",
+    "explanation": "Humorous track about family financial pressure. [web:74]"
+  },
+  {
+    "id": "pc-6",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Boutross 'Kionjo' 2025 features?",
+    "choices": [
+      "Lil Maina only",
+      "Maandy only",
+      "Both Lil Maina & Maandy",
+      "Solo"
+    ],
+    "answer": "Both Lil Maina & Maandy",
+    "explanation": "Street anthem collaboration peaked at #2 TikTok. [web:74]"
+  },
+  {
+    "id": "pc-7",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Wakadinali 'Chizi' feat who?",
+    "choices": [
+      "Maandy",
+      "Kitu Sewer",
+      "Both",
+      "Solo"
+    ],
+    "answer": "Kitu Sewer",
+    "explanation": "Dynamic Wakadinali combo dominated campus playlists. [web:74]"
+  },
+  {
+    "id": "pc-8",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Nviiri the Storyteller 2025 hit?",
+    "choices": [
+      "Hujawahi Nipenda",
+      "Sianda",
+      "Keki",
+      "Tuma Madoo"
+    ],
+    "answer": "Hujawahi Nipenda",
+    "explanation": "Emotional banger from Sol Generation. [web:74]"
+  },
+  {
+    "id": "pc-9",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "DJ Mura 'Likizo' 2025 club banger features?",
+    "choices": [
+      "Big Nyagz only",
+      "Liboi only",
+      "Both",
+      "Solo"
+    ],
+    "answer": "Both",
+    "explanation": "Club essential dominated Nairobi nightlife. [web:74]"
+  },
+  {
+    "id": "pc-10",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Blinky Bill 'Bella' 2025 collab?",
+    "choices": [
+      "Bahati",
+      "Lisa Oduor Noah",
+      "Nviiri",
+      "Solo"
+    ],
+    "answer": "Lisa Oduor Noah",
+    "explanation": "Smooth vibes peaked at #4 Spotify Kenya. [web:74]"
+  },
+  {
+    "id": "pc-11",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Matata's 2025 street heat?",
+    "choices": [
+      "Kionjo",
+      "Tiki Tako",
+      "Chizi",
+      "Kamini"
+    ],
+    "answer": "Tiki Tako",
+    "explanation": "Gengetone classic revival track. [web:74]"
+  },
+  {
+    "id": "pc-12",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Diaso & Rahmu transitioned from?",
+    "choices": [
+      "Actors to singers",
+      "Dancers to artists",
+      "TikTok to radio",
+      "Campus to producers"
+    ],
+    "answer": "Dancers to artists",
+    "explanation": "'Kifaa' viral dance turned music success. [web:74]"
+  },
+  {
+    "id": "pc-13",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Okello Max 2025 Afro-fusion?",
+    "choices": [
+      "Taya",
+      "Sianda",
+      "Keki",
+      "Pungulu"
+    ],
+    "answer": "Taya",
+    "explanation": "Modern Luo fusion sound trending. [web:74]"
+  },
+  {
+    "id": "pc-14",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Ally Fresh 'TUMA MADOO' feat?",
+    "choices": [
+      "Polaris Pauline",
+      "Bahati",
+      "Nviiri",
+      "Solo"
+    ],
+    "answer": "Polaris Pauline",
+    "explanation": "Dynamic duo peaked top 10 Spotify. [web:74]"
+  },
+  {
+    "id": "pc-15",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Waves KE Spotify TikTok playlist 2025 curator?",
+    "choices": [
+      "DJ F2",
+      "Matata",
+      "Iyanii",
+      "Wakadinali"
+    ],
+    "answer": "Waves KE",
+    "explanation": "Authority on Kenyan TikTok hits 2025. [web:70]"
+  },
+  {
+    "id": "pc-16",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Wakadinali Kenyatta University remix?",
+    "choices": [
+      "Kionjo",
+      "Campus Anthem",
+      "KU Flow",
+      "Chizi"
+    ],
+    "answer": "Campus Anthem",
+    "explanation": "Viral university takeover track. [web:74]"
+  },
+  {
+    "id": "pc-17",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Maombi Samson 2025 viral style?",
+    "choices": [
+      "Country-Swahili fusion",
+      "Pure Gengetone",
+      "Gospel rap",
+      "R&B"
+    ],
+    "answer": "Country-Swahili fusion",
+    "explanation": "TikTok country trendsetter blew up 2025. [web:55]"
+  },
+  {
+    "id": "pc-18",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "2025 Kenyan music prediction by experts?",
+    "choices": [
+      "Afro-fusion boom",
+      "Gengetone return",
+      "Gospel takeover",
+      "Kapuka revival"
+    ],
+    "answer": "Afro-fusion boom",
+    "explanation": "Benga+ohangla+Afrobeats dominating. [web:55]"
+  },
+  {
+    "id": "pc-19",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "TikTok Awards SSA 2025 Kenya musical powerhouse?",
+    "choices": [
+      "Maandy",
+      "Iyanii",
+      "Matata",
+      "Wakadinali"
+    ],
+    "answer": "Wakadinali",
+    "explanation": "Represented Kenya at Sub-Saharan awards. [web:80]"
+  },
+  {
+    "id": "pc-20",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "DJ F2 famous for 2025?",
+    "choices": [
+      "TikTok song mixes",
+      "Radio hosting",
+      "Club DJing",
+      "Music production"
+    ],
+    "answer": "TikTok song mixes",
+    "explanation": "Trending songs video mix king. [web:86]"
+  },
+  {
+    "id": "pc-21",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Bien-Aime 2025 solo prediction?",
+    "choices": [
+      "Afro-soul",
+      "Gengetone",
+      "Gospel",
+      "Rap"
+    ],
+    "answer": "Afro-soul",
+    "explanation": "Sauti Sol evolution continuing. [web:70]"
+  },
+  {
+    "id": "pc-22",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "'Anguka Nayo' dance originated from?",
+    "choices": [
+      "Club hit",
+      "Protest video",
+      "TikTok challenge",
+      "Wedding"
+    ],
+    "answer": "Protest video",
+    "explanation": "Viral lone protester in blue jacket. [web:64]"
+  },
+  {
+    "id": "pc-23",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Youth+ Festival 2025 theme?",
+    "choices": [
+      "Live Your Legacy",
+      "Wakati Wetu",
+      "Rizzler Era",
+      "Brain Rot"
+    ],
+    "answer": "Live Your Legacy",
+    "explanation": "Nairobi creative minds festival. [web:85]"
+  },
+  {
+    "id": "pc-24",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Gen Z protest lingo 'Baddie' means?",
+    "choices": [
+      "Protest leader",
+      "Fashion icon protester",
+      "Police",
+      "Riot gear"
+    ],
+    "answer": "Fashion icon protester",
+    "explanation": "Stylish female demonstrators. [web:81]"
+  },
+  {
+    "id": "pc-25",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "2025 Kenyan podcast capital?",
+    "choices": [
+      "Mombasa",
+      "Kisumu",
+      "Nairobi",
+      "Nakuru"
+    ],
+    "answer": "Nairobi",
+    "explanation": "Gen Z turned city into podcast hub. [web:67]"
+  },
+  {
+    "id": "pc-26",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Blankets & Wine 2025 likely headliner?",
+    "choices": [
+      "Sauti Sol",
+      "Willy Paul",
+      "Khaligraph",
+      "Bien"
+    ],
+    "answer": "Bien",
+    "explanation": "Solo festival vibes prediction. [web:55]"
+  },
+  {
+    "id": "pc-27",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Wakati Wetu festival 2025 focus?",
+    "choices": [
+      "Music only",
+      "Reparations education",
+      "Fashion",
+      "Sports"
+    ],
+    "answer": "Reparations education",
+    "explanation": "Edutainment around historical justice. [web:79]"
+  },
+  {
+    "id": "pc-28",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Big Nyagz 2025 club collab?",
+    "choices": [
+      "DJ Mura Likizo",
+      "Wakadinali Chizi",
+      "Maandy Kamini",
+      "Solo"
+    ],
+    "answer": "DJ Mura Likizo",
+    "explanation": "Club banger with Liboi also. [web:74]"
+  },
+  {
+    "id": "pc-29",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "2025 Gengetone flag bearer?",
+    "choices": [
+      "Ethic Entertainment",
+      "Sailors",
+      "Ochungulo Family",
+      "All faded"
+    ],
+    "answer": "Ethic Entertainment",
+    "explanation": "Still holding original Gengetone flame. [web:74]"
+  },
+  {
+    "id": "pc-30",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Maandy breakout solo 2025?",
+    "choices": [
+      "Kamini",
+      "Tiki Tako",
+      "Kionjo",
+      "Chizi"
+    ],
+    "answer": "Kamini",
+    "explanation": "Established him as solo artist. [web:74]"
+  },
+  {
+    "id": "pc-31",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Iyanii 2025 TikTok playlist dominance?",
+    "choices": [
+      "#1 most streamed",
+      "#5",
+      "#10",
+      "Not listed"
+    ],
+    "answer": "#1 most streamed",
+    "explanation": "Waves KE Spotify playlist king. [web:70]"
+  },
+  {
+    "id": "pc-32",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "PhilIt Productions Youth+ Festival role?",
+    "choices": [
+      "Sponsor",
+      "Panelist",
+      "Headliner",
+      "DJ"
+    ],
+    "answer": "Panelist",
+    "explanation": "Philip Karanja legacy discussion. [web:85]"
+  },
+  {
+    "id": "pc-33",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "2025 Kenyan music shift from?",
+    "choices": [
+      "Kapuka to Gengetone",
+      "Gengetone to Afro-fusion",
+      "Gospel to secular",
+      "Solo to groups"
+    ],
+    "answer": "Gengetone to Afro-fusion",
+    "explanation": "Regional sounds + Afrobeats rising. [web:55]"
+  },
+  {
+    "id": "pc-34",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Terry Mukiamba Youth+ Festival?",
+    "choices": [
+      "Musician",
+      "Organizer",
+      "Panelist",
+      "DJ"
+    ],
+    "answer": "Panelist",
+    "explanation": "Legacy building discussion with PhilIt. [web:85]"
+  },
+  {
+    "id": "pc-35",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Gen Z 'WanTam' protest slang origin?",
+    "choices": [
+      "Harambee twist",
+      "Club chant",
+      "TikTok sound",
+      "Campus"
+    ],
+    "answer": "Harambee twist",
+    "explanation": "Resistance version of national rallying cry. [web:87]"
+  },
+  {
+    "id": "pc-36",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "2025 TikTok Kenya dance starter?",
+    "choices": [
+      "Kionjo",
+      "Pungulu",
+      "Sianda",
+      "Chizi"
+    ],
+    "answer": "Pungulu",
+    "explanation": "Angry Panda Clan ignited dance craze. [web:74]"
+  },
+  {
+    "id": "pc-37",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Sol Generation 2025 leading artist?",
+    "choices": [
+      "Nviiri",
+      "Bien",
+      "Savara",
+      "All three"
+    ],
+    "answer": "Nviiri",
+    "explanation": "Storyteller carrying Sauti Sol legacy. [web:74]"
+  },
+  {
+    "id": "pc-38",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Bahati Empire 2025 collab success?",
+    "choices": [
+      "With Wakadinali",
+      "With Ethic",
+      "With Willy Paul",
+      "Solo only"
+    ],
+    "answer": "With Willy Paul",
+    "explanation": "Keki gospel-street phenomenon. [web:74]"
+  },
+  {
+    "id": "pc-39",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "2025 Kenyan TikTok mix master?",
+    "choices": [
+      "DJ Mura",
+      "DJ F2",
+      "DJ Shiti",
+      "DJ Pete"
+    ],
+    "answer": "DJ F2",
+    "explanation": "Trending songs video mix authority. [web:86]"
+  },
+  {
+    "id": "pc-40",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Kisumu emerging as 2025?",
+    "choices": [
+      "Podcast capital",
+      "Digital nomad hub",
+      "Creative scene",
+      "All three"
+    ],
+    "answer": "All three",
+    "explanation": "Besides Nairobi, Kisumu rising fast. [web:58]"
+  },
+  {
+    "id": "pc-41",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "2025 Spotify Kenya most searched artist?",
+    "choices": [
+      "Sauti Sol",
+      "Willy Paul",
+      "Khaligraph Jones",
+      "Wakadinali"
+    ],
+    "answer": "Wakadinali",
+    "explanation": "Campus + street domination. [web:70]"
+  },
+  {
+    "id": "pc-42",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Maandy 2025 confirmed breakout?",
+    "choices": [
+      "2024 was bigger",
+      "2025 peak",
+      "2026 prediction",
+      "Declining"
+    ],
+    "answer": "2025 peak",
+    "explanation": "Multiple solo hits established career. [web:74]"
+  },
+  {
+    "id": "pc-43",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Savara self-proclaimed 2025 mission?",
+    "choices": [
+      "Grammy",
+      "Redefine Kenyan music",
+      "Go gospel",
+      "Retire"
+    ],
+    "answer": "Redefine Kenyan music",
+    "explanation": "Sianda positioned as genre redefiner. [web:74]"
+  },
+  {
+    "id": "pc-44",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "2025 Kenyan festival with picnic vibe?",
+    "choices": [
+      "Rhino Charge",
+      "Safari Rally",
+      "Blankets & Wine",
+      "Camel Derby"
+    ],
+    "answer": "Blankets & Wine",
+    "explanation": "Music + fashion + picnic culture. [web:55]"
+  },
+  {
+    "id": "pc-45",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "TikTok Kenya 2025 playlist peak streams?",
+    "choices": [
+      "Pungulu",
+      "Keki",
+      "Sianda",
+      "Kionjo"
+    ],
+    "answer": "Pungulu",
+    "explanation": "Angry Panda Clan absolute domination. [web:70]"
+  },
+  {
+    "id": "pc-46",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Willy Paul 2025 career phase?",
+    "choices": [
+      "Pure gospel",
+      "Street fusion",
+      "International only",
+      "Retired"
+    ],
+    "answer": "Street fusion",
+    "explanation": "Keki with Bahati defined new sound. [web:74]"
+  },
+  {
+    "id": "pc-47",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "2025 Gen Z music consumption platform?",
+    "choices": [
+      "Radio",
+      "Spotify playlists",
+      "TV",
+      "CDs"
+    ],
+    "answer": "Spotify playlists",
+    "explanation": "Waves KE TikTok curation king. [web:70]"
+  },
+  {
+    "id": "pc-48",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Kitu Sewer 2025 notable collab?",
+    "choices": [
+      "DJ Mura",
+      "Wakadinali Chizi",
+      "Maandy",
+      "Solo"
+    ],
+    "answer": "Wakadinali Chizi",
+    "explanation": "Powered Wakadinali campus takeover. [web:74]"
+  },
+  {
+    "id": "pc-49",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "2025 Kenyan TikTok dance capital city?",
+    "choices": [
+      "Mombasa",
+      "Kisumu",
+      "Nakuru",
+      "Nairobi"
+    ],
+    "answer": "Nairobi",
+    "explanation": "Youth festival + creator hub. [web:85]"
+  },
+  {
+    "id": "pc-50",
+    "topic": "pop-culture",
+    "difficulty": "hard",
+    "question": "Biggest 2025 Kenyan song per Wakilisha?",
+    "choices": [
+      "Matata Tiki Tako",
+      "Angry Panda Pungulu",
+      "Willy Paul Keki",
+      "Savara Sianda"
+    ],
+    "answer": "Angry Panda Pungulu",
+    "explanation": "Topped Wakilisha Top 50 Kenyan Songs 2025. [web:74]"
+  }
+]

@@ -1,0 +1,576 @@
+{
+  "backToSchool": [
+    {
+      "id": "bts-1",
+      "topic": "back-to-school",
+      "difficulty": "easy",
+      "question": "What is the chemical symbol for water?",
+      "choices": ["H2O", "CO2", "NaCl", "O2"],
+      "answer": "H2O",
+      "explanation": "Water is made of 2 hydrogen atoms and 1 oxygen atom."
+    },
+    {
+      "id": "bts-2",
+      "topic": "back-to-school",
+      "difficulty": "easy",
+      "question": "What is the capital city of Kenya?",
+      "choices": ["Mombasa", "Nairobi", "Kisumu", "Nakuru"],
+      "answer": "Nairobi",
+      "explanation": "Nairobi has been Kenya's capital since independence in 1963."
+    },
+    {
+      "id": "bts-3",
+      "topic": "back-to-school",
+      "difficulty": "medium",
+      "question": "What is the value of Pi (π) to 2 decimal places?",
+      "choices": ["3.14", "3.41", "3.12", "3.24"],
+      "answer": "3.14",
+      "explanation": "Pi is approximately 3.14159..."
+    },
+    {
+      "id": "bts-4",
+      "topic": "back-to-school",
+      "difficulty": "easy",
+      "question": "Which planet is known as the Red Planet?",
+      "choices": ["Venus", "Jupiter", "Mars", "Saturn"],
+      "answer": "Mars",
+      "explanation": "Mars appears red due to iron oxide (rust) on its surface."
+    },
+    {
+      "id": "bts-5",
+      "topic": "back-to-school",
+      "difficulty": "medium",
+      "question": "What is the longest river in Africa?",
+      "choices": ["Congo River", "Nile River", "Niger River", "Zambezi River"],
+      "answer": "Nile River",
+      "explanation": "The Nile is approximately 6,650 km long."
+    },
+    {
+      "id": "bts-6",
+      "topic": "back-to-school",
+      "difficulty": "easy",
+      "question": "How many bones are in the adult human body?",
+      "choices": ["186", "206", "256", "306"],
+      "answer": "206",
+      "explanation": "Adults have 206 bones; babies are born with about 270."
+    }
+  ],
+  "popCulture": [
+    {
+      "id": "pc-1",
+      "topic": "pop-culture",
+      "difficulty": "easy",
+      "question": "Which Kenyan band sang 'Suzanna'?",
+      "choices": ["Sauti Sol", "H_art the Band", "Elani", "Kansoul"],
+      "answer": "Sauti Sol",
+      "explanation": "Suzanna was released by Sauti Sol in 2016."
+    },
+    {
+      "id": "pc-2",
+      "topic": "pop-culture",
+      "difficulty": "easy",
+      "question": "Who is known as the 'OG' of Gengetone?",
+      "choices": ["Sailors", "Ethic Entertainment", "Mejja", "Rekles"],
+      "answer": "Ethic Entertainment",
+      "explanation": "Ethic Entertainment pioneered the Gengetone genre with 'Lamba Lolo'."
+    },
+    {
+      "id": "pc-3",
+      "topic": "pop-culture",
+      "difficulty": "medium",
+      "question": "Complete the lyric: 'Bado Mimi ni _____'",
+      "choices": ["Mzuka", "Msupa", "Mboss", "Mtu wako"],
+      "answer": "Mtu wako",
+      "explanation": "From Otile Brown's hit song."
+    },
+    {
+      "id": "pc-4",
+      "topic": "pop-culture",
+      "difficulty": "easy",
+      "question": "Which K-pop group has members Jin, Suga, J-Hope, RM, Jimin, V, and Jungkook?",
+      "choices": ["BLACKPINK", "BTS", "EXO", "TWICE"],
+      "answer": "BTS",
+      "explanation": "BTS (Bangtan Sonyeondan) is a South Korean boy band formed in 2010."
+    },
+    {
+      "id": "pc-5",
+      "topic": "pop-culture",
+      "difficulty": "medium",
+      "question": "Who sang 'Midnight Rain'?",
+      "choices": ["Doja Cat", "Billie Eilish", "Taylor Swift", "Dua Lipa"],
+      "answer": "Taylor Swift",
+      "explanation": "Midnight Rain is from Taylor Swift's 'Midnights' album."
+    },
+    {
+      "id": "pc-6",
+      "topic": "pop-culture",
+      "difficulty": "easy",
+      "question": "Femi One is known for which hit song?",
+      "choices": ["Utawezana", "Superwoman", "Pilau Njeri", "All of the above"],
+      "answer": "All of the above",
+      "explanation": "Femi One has multiple hits including these songs."
+    },
+    {
+      "id": "pc-7",
+      "topic": "pop-culture",
+      "difficulty": "medium",
+      "question": "Which song went viral on TikTok: 'It's corn, a big lump with knobs'?",
+      "choices": ["Corn Song", "Corn Kid Remix", "It's Corn", "Corny"],
+      "answer": "It's Corn",
+      "explanation": "The Corn Song by Schmoyoho featuring the Corn Kid went viral in 2022."
+    },
+    {
+      "id": "pc-8",
+      "topic": "pop-culture",
+      "difficulty": "easy",
+      "question": "Which artist is known as 'Nviiri the Storyteller'?",
+      "choices": ["A Sol Generation artist", "An Ethic member", "A comedian", "A radio host"],
+      "answer": "A Sol Generation artist",
+      "explanation": "Nviiri is signed to Sol Generation, started by Sauti Sol."
+    }
+  ],
+  "socialMedia": [
+    {
+      "id": "sm-1",
+      "topic": "social-media",
+      "difficulty": "easy",
+      "question": "What does 'POV' mean on TikTok?",
+      "choices": ["Point of View", "Plenty of Views", "Post Original Video", "Personal Opinion Video"],
+      "answer": "Point of View",
+      "explanation": "POV videos show scenarios from a specific perspective."
+    },
+    {
+      "id": "sm-2",
+      "topic": "social-media",
+      "difficulty": "easy",
+      "question": "What does this emoji combo mean: 💀",
+      "choices": ["I'm dead (laughing)", "Danger", "Halloween", "Scary"],
+      "answer": "I'm dead (laughing)",
+      "explanation": "The skull emoji means something is extremely funny."
+    },
+    {
+      "id": "sm-3",
+      "topic": "social-media",
+      "difficulty": "medium",
+      "question": "What is 'Rizz'?",
+      "choices": ["A type of rice", "Charm or charisma", "A video filter", "A dance move"],
+      "answer": "Charm or charisma",
+      "explanation": "Rizz refers to someone's ability to attract others, especially romantically."
+    },
+    {
+      "id": "sm-4",
+      "topic": "social-media",
+      "difficulty": "easy",
+      "question": "Which platform introduced 'Stories' that disappear after 24 hours first?",
+      "choices": ["Instagram", "Facebook", "Snapchat", "WhatsApp"],
+      "answer": "Snapchat",
+      "explanation": "Snapchat introduced Stories in 2013, before Instagram copied it in 2016."
+    },
+    {
+      "id": "sm-5",
+      "topic": "social-media",
+      "difficulty": "medium",
+      "question": "What does 'No cap' mean?",
+      "choices": ["No hat", "No lies/for real", "No limit", "No problem"],
+      "answer": "No lies/for real",
+      "explanation": "'No cap' means you're being completely honest or serious."
+    },
+    {
+      "id": "sm-6",
+      "topic": "social-media",
+      "difficulty": "easy",
+      "question": "What is the maximum video length on TikTok as of 2024?",
+      "choices": ["1 minute", "3 minutes", "10 minutes", "60 minutes"],
+      "answer": "10 minutes",
+      "explanation": "TikTok extended video length to 10 minutes in 2022."
+    },
+    {
+      "id": "sm-7",
+      "topic": "social-media",
+      "difficulty": "medium",
+      "question": "What is 'Delulu'?",
+      "choices": ["A new app", "Being delusional", "A dance", "A food trend"],
+      "answer": "Being delusional",
+      "explanation": "Delulu is slang for delusional, often used humorously about unrealistic expectations."
+    },
+    {
+      "id": "sm-8",
+      "topic": "social-media",
+      "difficulty": "easy",
+      "question": "What does 'Slay' mean in internet slang?",
+      "choices": ["To kill", "To fail", "To do something really well", "To sleep"],
+      "answer": "To do something really well",
+      "explanation": "Slay means to excel or do something impressively."
+    }
+  ],
+  "moviesSeries": [
+    {
+      "id": "ms-1",
+      "topic": "movies-series",
+      "difficulty": "easy",
+      "question": "In 'Stranger Things', what is Eleven's favorite food?",
+      "choices": ["Pizza", "Eggo Waffles", "Burgers", "Ice cream"],
+      "answer": "Eggo Waffles",
+      "explanation": "Eleven is obsessed with Eggo waffles throughout the series."
+    },
+    {
+      "id": "ms-2",
+      "topic": "movies-series",
+      "difficulty": "easy",
+      "question": "Which Nigerian film features a character named 'Bling Lagbaja'?",
+      "choices": ["Living in Bondage", "The Wedding Party", "Chief Daddy", "King of Boys"],
+      "answer": "Chief Daddy",
+      "explanation": "Chief Daddy is a 2018 Nigerian comedy film."
+    },
+    {
+      "id": "ms-3",
+      "topic": "movies-series",
+      "difficulty": "medium",
+      "question": "Who plays Geralt of Rivia in 'The Witcher' (Seasons 1-3)?",
+      "choices": ["Chris Hemsworth", "Henry Cavill", "Jason Momoa", "Liam Hemsworth"],
+      "answer": "Henry Cavill",
+      "explanation": "Henry Cavill played Geralt before Liam Hemsworth took over in Season 4."
+    },
+    {
+      "id": "ms-4",
+      "topic": "movies-series",
+      "difficulty": "easy",
+      "question": "In which anime does 'Gear 5' appear?",
+      "choices": ["Naruto", "One Piece", "Dragon Ball", "Bleach"],
+      "answer": "One Piece",
+      "explanation": "Gear 5 is Luffy's most powerful transformation in One Piece."
+    },
+    {
+      "id": "ms-5",
+      "topic": "movies-series",
+      "difficulty": "medium",
+      "question": "Which K-drama features a genius con artist and a chaebol heir?",
+      "choices": ["Crash Landing on You", "Squid Game", "Vincenzo", "Extraordinary Attorney Woo"],
+      "answer": "Vincenzo",
+      "explanation": "Vincenzo follows an Italian-Korean mafia lawyer returning to Korea."
+    },
+    {
+      "id": "ms-6",
+      "topic": "movies-series",
+      "difficulty": "easy",
+      "question": "Who is the main villain in 'Black Panther: Wakanda Forever'?",
+      "choices": ["Thanos", "Namor", "Killmonger", "Kang"],
+      "answer": "Namor",
+      "explanation": "Namor, the king of Talokan, is the antagonist in Wakanda Forever."
+    },
+    {
+      "id": "ms-7",
+      "topic": "movies-series",
+      "difficulty": "medium",
+      "question": "Which streaming service produces 'Wednesday'?",
+      "choices": ["HBO Max", "Netflix", "Disney+", "Amazon Prime"],
+      "answer": "Netflix",
+      "explanation": "Wednesday is a Netflix original series directed by Tim Burton."
+    },
+    {
+      "id": "ms-8",
+      "topic": "movies-series",
+      "difficulty": "easy",
+      "question": "Complete the anime title: 'Attack on _____'",
+      "choices": ["Giants", "Titan", "Monsters", "Demons"],
+      "answer": "Titan",
+      "explanation": "Attack on Titan (Shingeki no Kyojin) is a popular manga/anime series."
+    }
+  ],
+  "sportsGaming": [
+    {
+      "id": "sg-1",
+      "topic": "sports-gaming",
+      "difficulty": "easy",
+      "question": "Which player has won the most Ballon d'Or awards?",
+      "choices": ["Cristiano Ronaldo", "Lionel Messi", "Neymar", "Kylian Mbappé"],
+      "answer": "Lionel Messi",
+      "explanation": "Messi has won 8 Ballon d'Or awards as of 2023."
+    },
+    {
+      "id": "sg-2",
+      "topic": "sports-gaming",
+      "difficulty": "easy",
+      "question": "Which Kenyan team has won the most KPL titles?",
+      "choices": ["AFC Leopards", "Gor Mahia", "Tusker FC", "Sofapaka"],
+      "answer": "Gor Mahia",
+      "explanation": "Gor Mahia has won the most Kenyan Premier League titles."
+    },
+    {
+      "id": "sg-3",
+      "topic": "sports-gaming",
+      "difficulty": "medium",
+      "question": "In FIFA, what does 'SBC' stand for?",
+      "choices": ["Squad Building Challenge", "Special Bronze Card", "Soccer Ball Control", "Super Bonus Card"],
+      "answer": "Squad Building Challenge",
+      "explanation": "SBCs are challenges where you submit squads for rewards."
+    },
+    {
+      "id": "sg-4",
+      "topic": "sports-gaming",
+      "difficulty": "easy",
+      "question": "Which team won the 2022 FIFA World Cup?",
+      "choices": ["France", "Brazil", "Argentina", "Germany"],
+      "answer": "Argentina",
+      "explanation": "Argentina beat France on penalties in the 2022 World Cup final."
+    },
+    {
+      "id": "sg-5",
+      "topic": "sports-gaming",
+      "difficulty": "medium",
+      "question": "In Valorant, which agent can revive teammates?",
+      "choices": ["Jett", "Sage", "Phoenix", "Reyna"],
+      "answer": "Sage",
+      "explanation": "Sage's ultimate ability 'Resurrection' can revive fallen teammates."
+    },
+    {
+      "id": "sg-6",
+      "topic": "sports-gaming",
+      "difficulty": "easy",
+      "question": "Which club does Erling Haaland play for (as of 2024)?",
+      "choices": ["Real Madrid", "Manchester City", "Bayern Munich", "PSG"],
+      "answer": "Manchester City",
+      "explanation": "Haaland joined Manchester City in 2022."
+    },
+    {
+      "id": "sg-7",
+      "topic": "sports-gaming",
+      "difficulty": "medium",
+      "question": "What is the highest rank in League of Legends?",
+      "choices": ["Diamond", "Master", "Grandmaster", "Challenger"],
+      "answer": "Challenger",
+      "explanation": "Challenger is the highest rank, limited to the top players on each server."
+    },
+    {
+      "id": "sg-8",
+      "topic": "sports-gaming",
+      "difficulty": "easy",
+      "question": "Which country won AFCON 2023?",
+      "choices": ["Nigeria", "Senegal", "Ivory Coast", "Morocco"],
+      "answer": "Ivory Coast",
+      "explanation": "Ivory Coast won AFCON 2023 held on home soil."
+    }
+  ],
+  "techTrends": [
+    {
+      "id": "tt-1",
+      "topic": "tech-trends",
+      "difficulty": "easy",
+      "question": "What does 'ChatGPT' stand for?",
+      "choices": ["Chat Generative Pre-trained Transformer", "Chat General Purpose Tool", "Chat Graphics Processing Tool", "Chat Great Programming Technology"],
+      "answer": "Chat Generative Pre-trained Transformer",
+      "explanation": "GPT stands for Generative Pre-trained Transformer, an AI language model."
+    },
+    {
+      "id": "tt-2",
+      "topic": "tech-trends",
+      "difficulty": "easy",
+      "question": "Which company makes the iPhone?",
+      "choices": ["Samsung", "Apple", "Google", "Microsoft"],
+      "answer": "Apple",
+      "explanation": "Apple has been making iPhones since 2007."
+    },
+    {
+      "id": "tt-3",
+      "topic": "tech-trends",
+      "difficulty": "medium",
+      "question": "What social media platform did Elon Musk rename to 'X'?",
+      "choices": ["Facebook", "Instagram", "Twitter", "TikTok"],
+      "answer": "Twitter",
+      "explanation": "Elon Musk rebranded Twitter to X in 2023."
+    },
+    {
+      "id": "tt-4",
+      "topic": "tech-trends",
+      "difficulty": "easy",
+      "question": "What does 'VR' stand for?",
+      "choices": ["Video Recording", "Virtual Reality", "Visual Rendering", "Voice Recognition"],
+      "answer": "Virtual Reality",
+      "explanation": "VR creates immersive simulated environments."
+    },
+    {
+      "id": "tt-5",
+      "topic": "tech-trends",
+      "difficulty": "medium",
+      "question": "Which app allows you to post only once per day at a random time?",
+      "choices": ["BeReal", "Threads", "Lemon8", "Gas"],
+      "answer": "BeReal",
+      "explanation": "BeReal notifies users at a random time to share authentic moments."
+    },
+    {
+      "id": "tt-6",
+      "topic": "tech-trends",
+      "difficulty": "easy",
+      "question": "Who is the CEO of Tesla?",
+      "choices": ["Jeff Bezos", "Mark Zuckerberg", "Elon Musk", "Tim Cook"],
+      "answer": "Elon Musk",
+      "explanation": "Elon Musk is CEO of Tesla, SpaceX, and owner of X (Twitter)."
+    },
+    {
+      "id": "tt-7",
+      "topic": "tech-trends",
+      "difficulty": "medium",
+      "question": "What is 'NFT' short for?",
+      "choices": ["New File Type", "Non-Fungible Token", "Network File Transfer", "Next Future Technology"],
+      "answer": "Non-Fungible Token",
+      "explanation": "NFTs are unique digital assets stored on blockchain."
+    },
+    {
+      "id": "tt-8",
+      "topic": "tech-trends",
+      "difficulty": "easy",
+      "question": "Which company developed Threads?",
+      "choices": ["Google", "Microsoft", "Meta", "Apple"],
+      "answer": "Meta",
+      "explanation": "Threads is Meta's text-based conversation app, linked to Instagram."
+    }
+  ],
+  "randomFun": [
+    {
+      "id": "rf-1",
+      "topic": "random-fun",
+      "difficulty": "easy",
+      "question": "What is the Kenyan slang for money?",
+      "choices": ["Doh", "Mulla", "Ganji", "All of the above"],
+      "answer": "All of the above",
+      "explanation": "Doh, Mulla, and Ganji are all Kenyan slang words for money."
+    },
+    {
+      "id": "rf-2",
+      "topic": "random-fun",
+      "difficulty": "medium",
+      "question": "Which animal is on the Kenyan coat of arms?",
+      "choices": ["Elephant", "Lion", "Both lions", "Rhino"],
+      "answer": "Both lions",
+      "explanation": "The Kenyan coat of arms features two lions holding spears."
+    },
+    {
+      "id": "rf-3",
+      "topic": "random-fun",
+      "difficulty": "easy",
+      "question": "What is the largest organ in the human body?",
+      "choices": ["Heart", "Liver", "Skin", "Brain"],
+      "answer": "Skin",
+      "explanation": "The skin is the largest organ, covering about 20 square feet."
+    },
+    {
+      "id": "rf-4",
+      "topic": "random-fun",
+      "difficulty": "medium",
+      "question": "How many counties are in Kenya?",
+      "choices": ["42", "47", "52", "45"],
+      "answer": "47",
+      "explanation": "Kenya has 47 counties as per the 2010 constitution."
+    },
+    {
+      "id": "rf-5",
+      "topic": "random-fun",
+      "difficulty": "easy",
+      "question": "What does 'Hakuna Matata' mean?",
+      "choices": ["Hello friend", "No worries", "Thank you", "Goodbye"],
+      "answer": "No worries",
+      "explanation": "Hakuna Matata is Swahili for 'no worries' or 'no problems'."
+    },
+    {
+      "id": "rf-6",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Riddle: I have cities, but no houses. I have mountains, but no trees. What am I?",
+      "choices": ["A dream", "A map", "A painting", "A memory"],
+      "answer": "A map",
+      "explanation": "A map shows cities, mountains, and forests without actual physical features."
+    },
+    {
+      "id": "rf-7",
+      "topic": "random-fun",
+      "difficulty": "easy",
+      "question": "What is Kenya's national language besides English?",
+      "choices": ["Kikuyu", "Swahili", "Luo", "Kalenjin"],
+      "answer": "Swahili",
+      "explanation": "Swahili and English are Kenya's two official languages."
+    },
+    {
+      "id": "rf-8",
+      "topic": "random-fun",
+      "difficulty": "medium",
+      "question": "Which mountain is the highest in Africa?",
+      "choices": ["Mount Kenya", "Mount Kilimanjaro", "Atlas Mountains", "Mount Elgon"],
+      "answer": "Mount Kilimanjaro",
+      "explanation": "Kilimanjaro is 5,895m tall, followed by Mount Kenya at 5,199m."
+    }
+  ],
+  "trueFalse": [
+    {
+      "id": "tf-1",
+      "topic": "true-false",
+      "difficulty": "easy",
+      "question": "True or False: Nairobi is called the 'Green City in the Sun'",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "Nairobi is nicknamed the Green City in the Sun due to its parks and sunny weather."
+    },
+    {
+      "id": "tf-2",
+      "topic": "true-false",
+      "difficulty": "easy",
+      "question": "True or False: Goldfish have a 3-second memory",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Goldfish can actually remember things for months!"
+    },
+    {
+      "id": "tf-3",
+      "topic": "true-false",
+      "difficulty": "easy",
+      "question": "True or False: Lightning never strikes the same place twice",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Lightning frequently strikes the same place, especially tall structures."
+    },
+    {
+      "id": "tf-4",
+      "topic": "true-false",
+      "difficulty": "easy",
+      "question": "True or False: Kenya straddles the equator",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "The equator passes through Kenya, dividing it into Northern and Southern hemispheres."
+    },
+    {
+      "id": "tf-5",
+      "topic": "true-false",
+      "difficulty": "medium",
+      "question": "True or False: Humans share about 60% of their DNA with bananas",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "Humans share approximately 60% of their DNA with bananas!"
+    },
+    {
+      "id": "tf-6",
+      "topic": "true-false",
+      "difficulty": "easy",
+      "question": "True or False: The Great Wall of China is visible from space",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "The Great Wall is too narrow to be seen from space with the naked eye."
+    },
+    {
+      "id": "tf-7",
+      "topic": "true-false",
+      "difficulty": "medium",
+      "question": "True or False: Octopuses have three hearts",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "Octopuses have three hearts - two pump blood to gills, one to the body."
+    },
+    {
+      "id": "tf-8",
+      "topic": "true-false",
+      "difficulty": "easy",
+      "question": "True or False: M-Pesa was invented in Kenya",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "M-Pesa was launched in Kenya in 2007 by Safaricom."
+    }
+  ]
+}

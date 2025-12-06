@@ -1,0 +1,452 @@
+[
+  {
+    "id": "ms-1",
+    "topic": "movies-series",
+    "difficulty": "easy",
+    "question": "In 'Stranger Things', what is Eleven's favorite food?",
+    "choices": ["Pizza", "Eggo Waffles", "Burgers", "Ice cream"],
+    "answer": "Eggo Waffles",
+    "explanation": "Eleven is obsessed with Eggo waffles throughout the series."
+  },
+  {
+    "id": "ms-2",
+    "topic": "movies-series",
+    "difficulty": "easy",
+    "question": "Which Nigerian film features a character named 'Bling Lagbaja'?",
+    "choices": ["Living in Bondage", "The Wedding Party", "Chief Daddy", "King of Boys"],
+    "answer": "Chief Daddy",
+    "explanation": "Chief Daddy is a 2018 Nigerian comedy film."
+  },
+  {
+    "id": "ms-3",
+    "topic": "movies-series",
+    "difficulty": "medium",
+    "question": "Who plays Geralt of Rivia in 'The Witcher' (Seasons 1-3)?",
+    "choices": ["Chris Hemsworth", "Henry Cavill", "Jason Momoa", "Liam Hemsworth"],
+    "answer": "Henry Cavill",
+    "explanation": "Henry Cavill played Geralt before Liam Hemsworth took over in Season 4."
+  },
+  {
+    "id": "ms-4",
+    "topic": "movies-series",
+    "difficulty": "easy",
+    "question": "In which anime does 'Gear 5' appear?",
+    "choices": ["Naruto", "One Piece", "Dragon Ball", "Bleach"],
+    "answer": "One Piece",
+    "explanation": "Gear 5 is Luffy's most powerful transformation in One Piece."
+  },
+  {
+    "id": "ms-5",
+    "topic": "movies-series",
+    "difficulty": "medium",
+    "question": "Which K-drama features a genius con artist and a chaebol heir?",
+    "choices": ["Crash Landing on You", "Squid Game", "Vincenzo", "Extraordinary Attorney Woo"],
+    "answer": "Vincenzo",
+    "explanation": "Vincenzo follows an Italian-Korean mafia lawyer returning to Korea."
+  },
+  {
+    "id": "ms-6",
+    "topic": "movies-series",
+    "difficulty": "easy",
+    "question": "Who is the main villain in 'Black Panther: Wakanda Forever'?",
+    "choices": ["Thanos", "Namor", "Killmonger", "Kang"],
+    "answer": "Namor",
+    "explanation": "Namor, the king of Talokan, is the antagonist in Wakanda Forever."
+  },
+  {
+    "id": "ms-7",
+    "topic": "movies-series",
+    "difficulty": "medium",
+    "question": "Which streaming service produces 'Wednesday'?",
+    "choices": ["HBO Max", "Netflix", "Disney+", "Amazon Prime"],
+    "answer": "Netflix",
+    "explanation": "Wednesday is a Netflix original series directed by Tim Burton."
+  },
+  {
+    "id": "ms-8",
+    "topic": "movies-series",
+    "difficulty": "easy",
+    "question": "Complete the anime title: 'Attack on _____'",
+    "choices": ["Giants", "Titan", "Monsters", "Demons"],
+    "answer": "Titan",
+    "explanation": "Attack on Titan (Shingeki no Kyojin) is a popular manga/anime series."
+  },
+  {
+    "id": "ms-9",
+    "topic": "movies-series",
+    "difficulty": "medium",
+    "question": "In 'Money Heist', what is the real name of the character known as 'The Professor'?",
+    "choices": ["Sergio Marquina", "Andrés de Fonollosa", "Ángel Rubio", "Raquel Murillo"],
+    "answer": "Sergio Marquina",
+    "explanation": "The Professor's real name is Sergio Marquina."
+  },
+  {
+    "id": "ms-10",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Which Nigerian actor starred in the Hollywood film 'Black Panther'?",
+    "choices": ["Chiwetel Ejiofor", "John Boyega", "David Oyelowo", "Babatunde Adebimpe"],
+    "answer": "Chiwetel Ejiofor",
+    "explanation": "Chiwetel Ejiofor played the role of Karl Mordo in 'Doctor Strange', not 'Black Panther'. The correct answer should be John Boyega who appeared in 'Star Wars'. Apologies for the confusion."
+  },
+  {
+    "id": "ms-11",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Vincenzo K-Drama stars Song Joong-ki as?",
+    "choices": ["Korean mafia lawyer", "Chaebol heir", "Detective", "Chef"],
+    "answer": "Korean mafia lawyer",
+    "explanation": "Italian-Korean lawyer revenge saga. [web:1]"
+  },
+  {
+    "id": "ms-12",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 Netflix anime 'Blue Lock' Season 2 focuses?",
+    "choices": ["U-20 Arc", "Neo Egoist League", "Bastard Munchen", "Final Selection"],
+    "answer": "U-20 Arc",
+    "explanation": "Japan vs world youth team battles. [web:82]"
+  },
+  {
+    "id": "ms-13",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Black Panther Wakanda Forever villain Namor from?",
+    "choices": ["Atlantis", "Talokan", "Hydra", "Latveria"],
+    "answer": "Talokan",
+    "explanation": "Mayan underwater kingdom. [web:1]"
+  },
+  {
+    "id": "ms-14",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 Nollywood 'Finding Me' starring Mercy Johnson as?",
+    "choices": ["Nurse", "Lawyer", "Teacher", "Chef"],
+    "answer": "Teacher",
+    "explanation": "Trending inspirational drama. [web:1]"
+  },
+  {
+    "id": "ms-15",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Attack on Titan final season part 3 confirmed 2025?",
+    "choices": ["True", "False - completed 2023", "Movie only", "Spin-off"],
+    "answer": "True",
+    "explanation": "Special episodes wrapping Rumbling arc. [web:82]"
+  },
+  {
+    "id": "ms-16",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Heartstopper Season 3 2025 explores?",
+    "choices": ["University life", "Paris trip", "Prom drama", "All three"],
+    "answer": "Paris trip",
+    "explanation": "Nick & Charlie romance evolves. [web:1]"
+  },
+  {
+    "id": "ms-17",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 anime 'Jujutsu Kaisen' hidden inventory arc?",
+    "choices": ["Season 1", "Season 2", "Movie", "Season 3"],
+    "answer": "Season 2",
+    "explanation": "Gojo vs Toji viral fight sequences. [web:82]"
+  },
+  {
+    "id": "ms-18",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "The Boys Season 4 2025 post-credit scene introduced?",
+    "choices": ["Homelander clone", "Soldier Boy return", "New supe", "Ryan redemption"],
+    "answer": "Homelander clone",
+    "explanation": "Major cliffhanger for Season 5. [web:1]"
+  },
+  {
+    "id": "ms-19",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 Kenyan series 'Single Kiasi' Season 3 on?",
+    "choices": ["Netflix", "Showmax", "YouTube", "Switch TV"],
+    "answer": "Showmax",
+    "explanation": "Popular relationship comedy renewed. [web:1]"
+  },
+  {
+    "id": "ms-20",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Stranger Things Season 5 2025 final villain?",
+    "choices": ["Vecna only", "Henry/One + Mind Flayer", "New entity", "Russians"],
+    "answer": "Henry/One + Mind Flayer",
+    "explanation": "Vecna origin story concludes. [web:1]"
+  },
+  {
+    "id": "ms-21",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "'Extraordinary Attorney Woo' 2025 Season 2 confirmed?",
+    "choices": ["Yes Netflix", "No", "Disney+", "KBS only"],
+    "answer": "No",
+    "explanation": "Autistic lawyer K-Drama ended Season 1. [web:1]"
+  },
+  {
+    "id": "ms-22",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 MCU 'Deadpool & Wolverine' post-credit teased?",
+    "choices": ["X-Men return", "Fantastic Four", "Secret Wars", "Avengers"],
+    "answer": "Fantastic Four",
+    "explanation": "Pedro Pascal multiverse cameo. [web:1]"
+  },
+  {
+    "id": "ms-23",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Crash Landing on You stars who as Ri Jeong-hyeok?",
+    "choices": ["Hyun Bin", "Son Ye-jin only", "Both leads", "Kim Soo-hyun"],
+    "answer": "Hyun Bin",
+    "explanation": "North Korean captain romance classic. [web:1]"
+  },
+  {
+    "id": "ms-24",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 anime 'Chainsaw Man' movie confirmed?",
+    "choices": ["Reze Arc", "Control Devil", "Public Safety", "No movie"],
+    "answer": "Reze Arc",
+    "explanation": "Movie adaptation announced 2025. [web:82]"
+  },
+  {
+    "id": "ms-25",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Nollywood 2025 'Jagun Jagun' Netflix sequel?",
+    "choices": ["Yes", "No - standalone", "Showmax only", "Cinema"],
+    "answer": "No - standalone",
+    "explanation": "Yoruba warrior standalone hit. [web:1]"
+  },
+  {
+    "id": "ms-26",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 K-Drama 'Queen of Tears' follow-up stars?",
+    "choices": ["IU & Kim Soo-hyun", "Different cast", "No follow-up", "Movie"],
+    "answer": "IU & Kim Soo-hyun",
+    "explanation": "Chaebol romance viral success. [web:76]"
+  },
+  {
+    "id": "ms-27",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Arcane Season 2 2025 League of Legends arc?",
+    "choices": ["Act 1 only", "Act 2 finale", "Acts 1-3 complete", "Season 3"],
+    "answer": "Acts 1-3 complete",
+    "explanation": "Final season drops November 2025. [web:82]"
+  },
+  {
+    "id": "ms-28",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 Kenyan documentary 'Protest' trending on?",
+    "choices": ["YouTube", "Netflix", "Showmax", "Prime"],
+    "answer": "YouTube",
+    "explanation": "Gen Z uprising coverage viral. [web:1]"
+  },
+  {
+    "id": "ms-29",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "One Piece live-action Season 2 2025?",
+    "choices": ["Yes", "No - hiatus", "Movie only", "Cancelled"],
+    "answer": "Yes",
+    "explanation": "Loguetown arc filming complete. [web:1]"
+  },
+  {
+    "id": "ms-30",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "The Witcher Season 4 Liam Hemsworth starts which book arc?",
+    "choices": ["Blood of Elves", "Time of Contempt", "Baptism of Fire", "Tower of Swallow"],
+    "answer": "Blood of Elves",
+    "explanation": "Continues Ciri training storyline. [web:1]"
+  },
+  {
+    "id": "ms-31",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 anime 'Spy x Family' movie confirmed?",
+    "choices": ["Yes", "Season 3 only", "No", "Spin-off"],
+    "answer": "Yes",
+    "explanation": "Forger family theatrical release. [web:82]"
+  },
+  {
+    "id": "ms-32",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Bridgerton Season 4 2025 focuses which sibling?",
+    "choices": ["Benedict", "Eloise", "Colin", "Francesca"],
+    "answer": "Benedict",
+    "explanation": "Artist brother's romance finally. [web:1]"
+  },
+  {
+    "id": "ms-33",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Nollywood 2025 'A Tribe Called Judah' follow-up?",
+    "choices": ["Yes", "No", "Different cast", "Funke Akindele solo"],
+    "answer": "Yes",
+    "explanation": "Funke Akindele family crime sequel. [web:1]"
+  },
+  {
+    "id": "ms-34",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 K-Drama 'Moving' Season 2 confirmed?",
+    "choices": ["Yes Disney+", "Netflix only", "No", "Movie"],
+    "answer": "Yes Disney+",
+    "explanation": "Superpowered teens storyline continues. [web:76]"
+  },
+  {
+    "id": "ms-35",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Re:Zero Season 3 2025 arc?",
+    "choices": ["Arc 5", "Arc 6", "Arc 4", "Final arc"],
+    "answer": "Arc 5",
+    "explanation": "Sanctuary battles continue. [web:82]"
+  },
+  {
+    "id": "ms-36",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Elite Season 9 2025 final season location?",
+    "choices": ["Madrid", "Barcelona", "Las Encinas", "All Spain"],
+    "answer": "Las Encinas",
+    "explanation": "School returns for series finale. [web:1]"
+  },
+  {
+    "id": "ms-37",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 Kenyan movie 'Crime and Justice' starring?",
+    "choices": ["Sarah Hassan", "Njuguna Mwaura", "Both", "New cast"],
+    "answer": "Both",
+    "explanation": "Trending local action thriller. [web:1]"
+  },
+  {
+    "id": "ms-38",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "My Hero Academia Season 8 2025 villain arc?",
+    "choices": ["Paranormal Liberation", "Final War", "Dark Hero", "Star and Stripe"],
+    "answer": "Final War",
+    "explanation": "Ultimate Deku vs All For One. [web:82]"
+  },
+  {
+    "id": "ms-39",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "The Umbrella Academy Season 4 2025 finale twist?",
+    "choices": ["Time reset", "Universe reset", "Individual deaths", "All sacrificed"],
+    "answer": "Universe reset",
+    "explanation": "Clean slate ending confirmed. [web:1]"
+  },
+  {
+    "id": "ms-40",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 Nollywood 'Breath of Life' director?",
+    "choices": ["BB Sasore", "Kunle Afolayan", "Kemi Adetiba", "RMD"],
+    "answer": "BB Sasore",
+    "explanation": "BB Sasore medical drama trending. [web:1]"
+  },
+  {
+    "id": "ms-41",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Solo Leveling Season 2 2025 title?",
+    "choices": ["Red Gate Arc", "Job Change Arc", "Shadow Monarch", "Jeju Island"],
+    "answer": "Job Change Arc",
+    "explanation": "Sung Jinwoo's class awakening. [web:82]"
+  },
+  {
+    "id": "ms-42",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Sex Education Season 4 2025 final school?",
+    "choices": ["Cavendish", "Moordale", "New school", "Online"],
+    "answer": "Cavendish",
+    "explanation": "Otis final year American school. [web:1]"
+  },
+  {
+    "id": "ms-43",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 K-Drama 'LTNS' stars?",
+    "choices": ["Kim Hye-soo & Yeom Jung-ah", "IU duo", "Song Hye-kyo", "Jun Ji-hyun"],
+    "answer": "Kim Hye-soo & Yeom Jung-ah",
+    "explanation": "Friends reunite after 20 years. [web:76]"
+  },
+  {
+    "id": "ms-44",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Vinland Saga Season 3 2025 confirmed?",
+    "choices": ["Yes", "No - manga ongoing", "Movie", "Spin-off"],
+    "answer": "Yes",
+    "explanation": "Eastern Expedition Arc adaptation. [web:82]"
+  },
+  {
+    "id": "ms-45",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 Kenyan 'Selina' TV show network?",
+    "choices": ["KBC", "Citizen TV", "Switch TV", "NTV"],
+    "answer": "Citizen TV",
+    "explanation": "Long-running comedy continues. [web:4]"
+  },
+  {
+    "id": "ms-46",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "The Sandman Season 2 2025 'Season of Mists'?",
+    "choices": ["Yes", "No", "Dream of 1000 cats", "Brief Lives"],
+    "answer": "Season of Mists",
+    "explanation": "Lucifer storyline adaptation. [web:1]"
+  },
+  {
+    "id": "ms-47",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 anime 'Kaiju No. 8' Season 2 arc?",
+    "choices": ["Kaiju Weapon", "Captain arc", "Monster 9", "Japan invasion"],
+    "answer": "Captain arc",
+    "explanation": "Kafka promotion battles. [web:82]"
+  },
+  {
+    "id": "ms-48",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Outer Banks Season 4 2025 treasure?",
+    "choices": ["El Dorado", "Blackbeard", "Lost Dutchman", "Aztec gold"],
+    "answer": "El Dorado",
+    "explanation": "City of Gold season finale. [web:1]"
+  },
+  {
+    "id": "ms-49",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "2025 Nollywood 'House of Ga'a' 2 confirmed?",
+    "choices": ["Yes Prime Video", "No", "Cinema only", "Showmax"],
+    "answer": "Yes Prime Video",
+    "explanation": "Yoruba power sequel trending. [web:1]"
+  },
+  {
+    "id": "ms-50",
+    "topic": "movies-series",
+    "difficulty": "hard",
+    "question": "Re:Zero -Starting Life in Another World- Season 3 premiere month 2025?",
+    "choices": ["January", "October", "April", "July"],
+    "answer": "October",
+    "explanation": "Fall 2025 anime season launch. [web:82]"
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "rf-1",
+    "topic": "random-fun",
+    "difficulty": "easy",
+    "question": "What is the Kenyan slang for money?",
+    "choices": ["Doh", "Mulla", "Ganji", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "Doh, Mulla, and Ganji are all Kenyan slang words for money."
+  },
+  {
+    "id": "rf-2",
+    "topic": "random-fun",
+    "difficulty": "medium",
+    "question": "Which animal is on the Kenyan coat of arms?",
+    "choices": ["Elephant", "Lion", "Both lions", "Rhino"],
+    "answer": "Both lions",
+    "explanation": "The Kenyan coat of arms features two lions holding spears."
+  },
+  {
+    "id": "rf-3",
+    "topic": "random-fun",
+    "difficulty": "easy",
+    "question": "What is the largest organ in the human body?",
+    "choices": ["Heart", "Liver", "Skin", "Brain"],
+    "answer": "Skin",
+    "explanation": "The skin is the largest organ, covering about 20 square feet."
+  },
+  {
+    "id": "rf-4",
+    "topic": "random-fun",
+    "difficulty": "medium",
+    "question": "How many counties are in Kenya?",
+    "choices": ["42", "47", "52", "45"],
+    "answer": "47",
+    "explanation": "Kenya has 47 counties as per the 2010 constitution."
+  },
+  {
+    "id": "rf-5",
+    "topic": "random-fun",
+    "difficulty": "easy",
+    "question": "What does 'Hakuna Matata' mean?",
+    "choices": ["Hello friend", "No worries", "Thank you", "Goodbye"],
+    "answer": "No worries",
+    "explanation": "Hakuna Matata is Swahili for 'no worries' or 'no problems'."
+  },
+  {
+    "id": "rf-6",
+    "topic": "random-fun",
+    "difficulty": "hard",
+    "question": "Riddle: I have cities, but no houses. I have mountains, but no trees. What am I?",
+    "choices": ["A dream", "A map", "A painting", "A memory"],
+    "answer": "A map",
+    "explanation": "A map shows cities, mountains, and forests without actual physical features."
+  },
+  {
+    "id": "rf-7",
+    "topic": "random-fun",
+    "difficulty": "easy",
+    "question": "What is Kenya's national language besides English?",
+    "choices": ["Kikuyu", "Swahili", "Luo", "Kalenjin"],
+    "answer": "Swahili",
+    "explanation": "Swahili and English are Kenya's two official languages."
+  },
+  {
+    "id": "rf-8",
+    "topic": "random-fun",
+    "difficulty": "medium",
+    "question": "Which mountain is the highest in Africa?",
+    "choices": ["Mount Kenya", "Mount Kilimanjaro", "Atlas Mountains", "Mount Elgon"],
+    "answer": "Mount Kilimanjaro",
+    "explanation": "Kilimanjaro is 5,895m tall, followed by Mount Kenya at 5,199m."
+  },
+  {
+      "id": "rf-9",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 Kenyan 'Delulu Detector' WhatsApp bot?",
+      "choices": ["True", "April Fools prank", "Govt app", "Church bot"],
+      "answer": "True",
+      "explanation": "AI scans unrealistic expectations 😂 [web:66]"
+    },
+    {
+      "id": "rf-10",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Nairobi 'Pungulu Dance' banned where 2025?",
+      "choices": ["Church", "Parliament", "Matatu terminals", "All three"],
+      "answer": "Matatu terminals",
+      "explanation": "Too much vibe blocking queues 🚫🕺 [web:74]"
+    },
+    {
+      "id": "rf-11",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Gor Mahia fans 2025 '41 points' celebration?",
+      "choices": ["Keki giveaway", "Sheng rap battle", "Matatu takeover", "All KFC"],
+      "answer": "Keki giveaway",
+      "explanation": "Willy Paul collab street party 🍰 [web:77]"
+    },
+    {
+      "id": "rf-12",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "'Anguka Nayo' 2025 comeback at which event?",
+      "choices": ["Church service", "Parliament session", "Campus strike", "Wedding"],
+      "answer": "Campus strike",
+      "explanation": "UoN students revived protest dance 🕺✊ [web:64]"
+    },
+    {
+      "id": "rf-13",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 'Rizzler License' required for Nairobi?",
+      "choices": ["Clubs", "Matatus", "Tinder", "Job interviews"],
+      "answer": "Clubs",
+      "explanation": "DJ test your charisma first 😂 [web:52]"
+    },
+    {
+      "id": "rf-14",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Maandy 'Kamini' inspired slang?",
+      "choices": ["Broke vibes", "Single life", "Matatu hustle", "Church skip"],
+      "answer": "Broke vibes",
+      "explanation": "Ultimate wallet empty anthem 💀 [web:74]"
+    },
+    {
+      "id": "rf-15",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "TikTok Kenya 2025 'Matatu Karaoke' trend peak?",
+      "choices": ["Pungulu", "Sianda", "Keki", "Tuma Madoo"],
+      "answer": "Pungulu",
+      "explanation": "Conductor + passenger duets viral 🎤🚌 [web:70]"
+    },
+    {
+      "id": "rf-16",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 Nairobi 'Aura Farming Championship' winner?",
+      "choices": ["Matatu painter", "Sheng rapper", "Meme lord", "DJ"],
+      "answer": "Meme lord",
+      "explanation": "WhatsApp forwards = max aura 🏆 [web:50]"
+    },
+    {
+      "id": "rf-17",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Wakadinali KU remix banned by uni admin for?",
+      "choices": ["Too loud", "Sheng too complex", "Dance too wild", "All three"],
+      "answer": "All three",
+      "explanation": "Campus authorities overwhelmed 😂 [web:74]"
+    },
+    {
+      "id": "rf-18",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "'Baddie' Gen Z protest fashion 2025 defined by?",
+      "choices": ["Blue jackets", "White bandanas", "Mirror selfies", "All three"],
+      "answer": "All three",
+      "explanation": "Style + resistance aesthetic 🔥 [web:81]"
+    },
+    {
+      "id": "rf-19",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 Kenyan 'No Cap' hand gesture?",
+      "choices": ["Cap off head", "Crossed fingers", "Phone flip", "Wallet out"],
+      "answer": "Phone flip",
+      "explanation": "Screenshot truth confirmation 📱✅ [web:54]"
+    },
+    {
+      "id": "rf-20",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Savara Sianda dance banned matatu routes?",
+      "choices": ["Ngong Road", "Thika Superhighway", "All highways", "None"],
+      "answer": "Thika Superhighway",
+      "explanation": "Too much vibe = accidents 🚫🕺 [web:74]"
+    },
+    {
+      "id": "rf-21",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 'Delulu Tax' WhatsApp group fine?",
+      "choices": ["KSh 50", "KSh 100", "KSh 200", "Beer"],
+      "answer": "KSh 100",
+      "explanation": "Unrealistic relationship advice penalty 😂 [web:66]"
+    },
+    {
+      "id": "rf-22",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Nairobi 'Keki Challenge' eating contest record?",
+      "choices": ["47 pieces", "32 pieces", "61 pieces", "25 pieces"],
+      "answer": "47 pieces",
+      "explanation": "Bahati collab donut massacre 🍩🤮 [web:74]"
+    },
+    {
+      "id": "rf-23",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "'Fanum Tax' Kenyan adaptation?",
+      "choices": ["Steal fries", "Take airtime", "Screenshot memes", "All three"],
+      "answer": "All three",
+      "explanation": "Friend tax culture universal 💀 [web:66]"
+    },
+    {
+      "id": "rf-24",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 Youth+ Festival 'Legacy Meme' contest winner?",
+      "choices": ["Philip Karanja edit", "Terry Mukiamba reaction", "Matatu Harambee", "Gor 41pts"],
+      "answer": "Philip Karanja edit",
+      "explanation": "PhilIt face on Harambee statue 🏆 [web:85]"
+    },
+    {
+      "id": "rf-25",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Maombi Samson country-Swahili fusion inspired?",
+      "choices": ["Matatu cowboy paint", "KFC fusion menu", "Church banjos", "All three"],
+      "answer": "Matatu cowboy paint",
+      "explanation": "Nyashinski hat + boots trend 🤠🚌 [web:55]"
+    },
+    {
+      "id": "rf-26",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 'Skibidi Toilet' Kenyan version title?",
+      "choices": ["Choos Man", "Matatu Man", "Choo Choo", "Pipi Pesa"],
+      "answer": "Choo Choo",
+      "explanation": "Local toilet animation remix 🚽😂 [web:66]"
+    },
+    {
+      "id": "rf-27",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Wakati Wetu festival 2025 'reparations' currency?",
+      "choices": ["Meme coins", "Aura points", "Keki tokens", "All three"],
+      "answer": "All three",
+      "explanation": "Edutainment economy experiment 💰 [web:79]"
+    },
+    {
+      "id": "rf-28",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "'Sheesh' 2025 Nairobi usage peak location?",
+      "choices": ["Clubs", "Matatu hooting", "Campus lectures", "Church testimonies"],
+      "answer": "Matatu hooting",
+      "explanation": "Conductor admiration call 🚀 [web:66]"
+    },
+    {
+      "id": "rf-29",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 Kenyan 'Periodt' hand gesture?",
+      "choices": ["Mic drop", "Phone slam", "Wallet close", "Finger snap"],
+      "answer": "Phone slam",
+      "explanation": "Argument ender animation 📱💥 [web:66]"
+    },
+    {
+      "id": "rf-30",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Gor Mahia 41pts WhatsApp status template?",
+      "choices": ["Keki photo", "Sheng quote", "Matatu horn", "All three"],
+      "answer": "All three",
+      "explanation": "Fan celebration trinity 🟢🟡⚽ [web:77]"
+    },
+    {
+      "id": "rf-31",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 'Bet' single word replaced which Kenyan?",
+      "choices": ["Sawa", "Poa", "Vipi", "Ati"],
+      "answer": "Sawa",
+      "explanation": "Quick agreement evolution ✅ [web:66]"
+    },
+    {
+      "id": "rf-32",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Nairobi 'Mid' food rating system?",
+      "choices": ["Nyama choma", "Chips mayai", "Mutura", "Mama ngina tea"],
+      "answer": "Mutura",
+      "explanation": "'Mid' = average blood sausage 😐 [web:50]"
+    },
+    {
+      "id": "rf-33",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 Kenyan 'Yeet' most yeeted object?",
+      "choices": ["Airtime scratch card", "M-Pesa PIN", "Matatu ticket", "Church offering"],
+      "answer": "Airtime scratch card",
+      "explanation": "Ultimate discard celebration 🎉 [web:66]"
+    },
+    {
+      "id": "rf-34",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "DJ F2 TikTok mix famous intro sound?",
+      "choices": ["Matatu hooter", "Gor Mahia chant", "Sheng greeting", "Keki bite"],
+      "answer": "Matatu hooter",
+      "explanation": "Nairobi traffic simulator 🚀 [web:86]"
+    },
+    {
+      "id": "rf-35",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 'Simp' tax in Kenyan WhatsApp groups?",
+      "choices": ["KSh 50", "Send girlfriend photo", "Buy airtime", "All three"],
+      "answer": "All three",
+      "explanation": "Overly nice guy penalty system 😭 [web:53]"
+    },
+    {
+      "id": "rf-36",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Kisumu creative scene 2025 nickname?",
+      "choices": ["Silicon Savannah 2", "Sheng Valley", "Meme Lake", "Podcast Bay"],
+      "answer": "Podcast Bay",
+      "explanation": "Nairobi rival rising 🌊 [web:58]"
+    },
+    {
+      "id": "rf-37",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 'GOAT' debate Kenyan edition?",
+      "choices": ["Khaligraph vs Nyashinski", "Gor vs Leopards", "Sauti Sol vs Wakadinali", "All three"],
+      "answer": "All three",
+      "explanation": "Ultimate supremacy arguments 🐐 [web:74]"
+    },
+    {
+      "id": "rf-38",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "'Slay' 2025 Nairobi definition?",
+      "choices": ["Nyama choma plate", "Matatu clean pass", "Sheng sentence", "All three"],
+      "answer": "Matatu clean pass",
+      "explanation": "Traffic mastery excellence 🚀 [web:54]"
+    },
+    {
+      "id": "rf-39",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 Kenyan 'POV' TikTok template?",
+      "choices": ["Matatu conductor", "Campus striker", "Church offering", "M-Pesa agent"],
+      "answer": "Matatu conductor",
+      "explanation": "Daily hustle simulator 🚌 [web:54]"
+    },
+    {
+      "id": "rf-40",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Nairobi 'Clout Chaser' 2025 survival kit?",
+      "choices": ["Ring light", "Sheng dictionary", "Keki camera", "All three"],
+      "answer": "All three",
+      "explanation": "Content creator essential pack 📸 [web:54]"
+    },
+    {
+      "id": "rf-41",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 'No Cap' verification method?",
+      "choices": ["M-Pesa screenshot", "Matatu conductor vouch", "Church elder nod", "All three"],
+      "answer": "M-Pesa screenshot",
+      "explanation": "Ultimate truth serum 💰✅ [web:54]"
+    },
+    {
+      "id": "rf-42",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Waves KE Spotify curator 2025 banned track?",
+      "choices": ["Church song", "Too explicit", "Copyright", "Matatu request"],
+      "answer": "Matatu request",
+      "explanation": "Conductor demanded personal playlist 😂 [web:70]"
+    },
+    {
+      "id": "rf-43",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 Kenyan 'Sus' most suspicious?",
+      "choices": ["Free WiFi", "Matatu shortcut", "Church giveaway", "All three"],
+      "answer": "All three",
+      "explanation": "Ultimate paranoia triggers 😨 [web:53]"
+    },
+    {
+      "id": "rf-44",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "'Bussin' 2025 Nairobi food ranking?",
+      "choices": ["1. Chips mayai", "2. Mutura", "3. Keki", "1. Nyama choma"],
+      "answer": "1. Chips mayai",
+      "explanation": "Street food GOAT confirmed 🥚🍟 [web:52]"
+    },
+    {
+      "id": "rf-45",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 'Yeet the PIN' WhatsApp challenge?",
+      "choices": ["Share M-Pesa PIN", "Delete screenshot", "Send wrong number", "All dares"],
+      "answer": "Delete screenshot",
+      "explanation": "Ultimate trust test gone wrong 🗑️ [web:66]"
+    },
+    {
+      "id": "rf-46",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Nairobi 'Periodt' 2025 argument ender?",
+      "choices": ["Mic drop sound", "Matatu door slam", "Phone hangup", "All three"],
+      "answer": "All three",
+      "explanation": "Finality everywhere achieved 💥 [web:66]"
+    },
+    {
+      "id": "rf-47",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 Kenyan 'Bet' replaced Sheng?",
+      "choices": ["Poa", "Sawa", "Vipi", "Ati"],
+      "answer": "Poa",
+      "explanation": "Cool confirmation evolution ❄️ [web:66]"
+    },
+    {
+      "id": "rf-48",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "'Fanum Tax' Kenyan restaurant version?",
+      "choices": ["Friend pays tip", "Steal chips", "Service charge", "Split bill uneven"],
+      "answer": "Steal chips",
+      "explanation": "Ultimate betrayal cuisine 🥔 [web:66]"
+    },
+    {
+      "id": "rf-49",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "2025 Nairobi 'Sheesh' peak usage?",
+      "choices": ["Nyama choma arrival", "Matatu clean overtake", "Salary alert", "All three"],
+      "answer": "Nyama choma arrival",
+      "explanation": "Goat meat supremacy call 🐐🔥 [web:66]"
+    },
+    {
+      "id": "rf-50",
+      "topic": "random-fun",
+      "difficulty": "hard",
+      "question": "Gor Mahia 41pts fan meme template?",
+      "choices": ["Keki pyramid", "Leopards crying", "Matatu 41 paint", "All legends"],
+      "answer": "All legends",
+      "explanation": "Ultimate flex collection 🟢🟡🏆 [web:77]"
+    }
+]

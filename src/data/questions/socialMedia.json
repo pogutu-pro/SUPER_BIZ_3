@@ -1,0 +1,547 @@
+[
+  {
+    "id": "sm-1",
+    "topic": "social-media",
+    "difficulty": "easy",
+    "question": "What does 'Brain rot' mean in 2025 social media?",
+    "choices": ["Smart learning", "Mindless scrolling addiction", "Study app", "AI content"],
+    "answer": "Mindless scrolling addiction",
+    "explanation": "Excessive low-quality content consumption causing mental fog."
+  },
+  {
+    "id": "sm-2",
+    "topic": "social-media",
+    "difficulty": "easy",
+    "question": "'Umebant' 2025 Kenyan Gen Z slang means?",
+    "choices": ["You failed badly", "You're the best", "Understand me", "Ultimate win"],
+    "answer": "You failed badly",
+    "explanation": "Revived Sheng term for messing up or awkward failure."
+  },
+  {
+    "id": "sm-3",
+    "topic": "social-media",
+    "difficulty": "medium",
+    "question": "What does 'Yap' mean on TikTok 2025?",
+    "choices": ["Dance move", "Talking too much/nonsense", "Yawning", "Quick reply"],
+    "answer": "Talking too much/nonsense",
+    "explanation": "Non-stop pointless chatter in conversations."
+  },
+  {
+    "id": "sm-4",
+    "topic": "social-media",
+    "difficulty": "easy",
+    "question": "'Let them cook' TikTok trend means?",
+    "choices": ["Stop trying", "Allow to proceed uninterrupted", "Share recipe", "Burn it"],
+    "answer": "Allow to proceed uninterrupted",
+    "explanation": "Give space for ideas/actions to develop naturally."
+  },
+  {
+    "id": "sm-5",
+    "topic": "social-media",
+    "difficulty": "medium",
+    "question": "'Crashing out' 2025 slang refers to?",
+    "choices": ["Sleeping", "Acting recklessly/wild", "Partying", "Winning"],
+    "answer": "Acting recklessly/wild",
+    "explanation": "Losing control or going insane dramatically."
+  },
+  {
+    "id": "sm-6",
+    "topic": "social-media",
+    "difficulty": "easy",
+    "question": "What is 'Doomscrolling'?",
+    "choices": ["Positive browsing", "Endless negative news", "Fast scrolling", "Night mode"],
+    "answer": "Endless negative news",
+    "explanation": "Mindless consumption of bad news feeds."
+  },
+  {
+    "id": "sm-7",
+    "topic": "social-media",
+    "difficulty": "medium",
+    "question": "'Main character energy' means?",
+    "choices": ["Shy vibe", "Life's protagonist confidence", "Villain mode", "Background role"],
+    "answer": "Life's protagonist confidence",
+    "explanation": "Acting like star of your own story."
+  },
+  {
+    "id": "sm-8",
+    "topic": "social-media",
+    "difficulty": "easy",
+    "question": "'Soft launch' on Instagram?",
+    "choices": ["Full reveal", "Subtle relationship hint", "Delete post", "Sponsored"],
+    "answer": "Subtle relationship hint",
+    "explanation": "Vague teaser without direct announcement."
+  },
+  {
+    "id": "sm-9",
+    "topic": "social-media",
+    "difficulty": "medium",
+    "question": "2025 Kenyan social media penetration?",
+    "choices": ["50%", "93% population", "20%", "70%"],
+    "answer": "93% population",
+    "explanation": "Nearly universal usage across demographics."
+  },
+  {
+    "id": "sm-10",
+    "topic": "social-media",
+    "difficulty": "easy",
+    "question": "'No cap' 2025 meaning?",
+    "choices": ["No hat", "No lies/truth", "No limit", "No problem"],
+    "answer": "No lies/truth",
+    "explanation": "Complete honesty confirmation."
+  },
+  {
+    "id": "sm-11",
+    "topic": "social-media",
+    "difficulty": "medium",
+    "question": "'Rizzler' Kenyan vs global difference?",
+    "choices": ["Same", "More aggressive charm", "Family charm", "Academic"],
+    "answer": "More aggressive charm",
+    "explanation": "Local twist on charisma slang."
+  },
+  {
+    "id": "sm-12",
+    "topic": "social-media",
+    "difficulty": "easy",
+    "question": "Instagram Reels algorithm favors 2025?",
+    "choices": ["Photos", "Reels >15s", "Stories", "Carousels"],
+    "answer": "Reels >15s",
+    "explanation": "Short video format dominates feeds."
+  },
+  {
+    "id": "sm-13",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "Kenya Gen Z podcast capital 2025?",
+    "choices": ["Mombasa", "Kisumu", "Nairobi", "Eldoret"],
+    "answer": "Nairobi",
+    "explanation": "Youth content creation headquarters."
+  },
+  {
+    "id": "sm-14",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Fanum tax' 2025 viral meme?",
+    "choices": ["Streamer fee", "Stealing friend's food", "Subscription", "Delivery"],
+    "answer": "Stealing friend's food",
+    "explanation": "Humorous food theft justification."
+  },
+  {
+    "id": "sm-15",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "💀 emoji primary 2025 use?",
+    "choices": ["Danger", "Dead laughing", "Halloween", "Gaming"],
+    "answer": "Dead laughing",
+    "explanation": "Extreme humor reaction."
+  },
+  {
+    "id": "sm-16",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "2025 Kenyan Google trend #1?",
+    "choices": ["Jobs", "Gen Z slang", "Matatu fares", "Football"],
+    "answer": "Gen Z slang",
+    "explanation": "Language searches dominate."
+  },
+  {
+    "id": "sm-17",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Mid' 2025 evaluation slang?",
+    "choices": ["Excellent", "Average/mediocre", "Terrible", "Unique"],
+    "answer": "Average/mediocre",
+    "explanation": "Neither impressive nor bad."
+  },
+  {
+    "id": "sm-18",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "Gen Z favorite Kenyan meme spot?",
+    "choices": ["Instagram", "TikTok", "X", "WhatsApp Status"],
+    "answer": "WhatsApp Status",
+    "explanation": "Group sharing central hub."
+  },
+  {
+    "id": "sm-19",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "Stories feature originated where?",
+    "choices": ["Instagram", "Facebook", "Snapchat 2013", "TikTok"],
+    "answer": "Snapchat 2013",
+    "explanation": "24hr disappearing content pioneer."
+  },
+  {
+    "id": "sm-20",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Sheesh' 2025 reaction?",
+    "choices": ["Disappointment", "Impressed/surprised", "Angry", "Bored"],
+    "answer": "Impressed/surprised",
+    "explanation": "Vocal admiration expression."
+  },
+  {
+    "id": "sm-21",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Bet' single word 2025 meaning?",
+    "choices": ["Wager", "Agreement/okay", "Surprise", "Challenge"],
+    "answer": "Agreement/okay",
+    "explanation": "Quick casual confirmation."
+  },
+  {
+    "id": "sm-22",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "Threads vs TikTok Kenya 2025 users?",
+    "choices": ["Threads bigger", "TikTok 10x", "Equal", "Threads declining"],
+    "answer": "TikTok 10x",
+    "explanation": "TikTok maintains massive lead."
+  },
+  {
+    "id": "sm-23",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "Kenya Gen Z daily social media time?",
+    "choices": ["<1hr", "1-2hr", "3-5hr", ">8hr"],
+    "answer": "3-5hr",
+    "explanation": "Heavy daily engagement patterns."
+  },
+  {
+    "id": "sm-24",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "😂🔥👀 combo 2025 meaning?",
+    "choices": ["Emergency", "Flexing success", "Food review", "Movie rec"],
+    "answer": "Flexing success",
+    "explanation": "Laughing at impressive achievement."
+  },
+  {
+    "id": "sm-25",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "2025 Kenyan WhatsApp forward trend?",
+    "choices": ["Voice notes", "TikTok videos", "AI images", "All three"],
+    "answer": "All three",
+    "explanation": "Multimedia dominates group chats."
+  },
+  {
+    "id": "sm-26",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Skibidi' 2025 cultural impact?",
+    "choices": ["Dance", "Toilet animation meme", "Food", "Car mod"],
+    "answer": "Toilet animation meme",
+    "explanation": "Absurd viral animation phenomenon."
+  },
+  {
+    "id": "sm-27",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "Kenya Gen Z content platform 2025?",
+    "choices": ["YouTube", "TikTok", "Instagram", "Snapchat"],
+    "answer": "TikTok",
+    "explanation": "Viral creator economy leader."
+  },
+  {
+    "id": "sm-28",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "TikTok max video length Kenya 2025?",
+    "choices": ["3min", "10min", "60min", "No limit"],
+    "answer": "10min",
+    "explanation": "Extended format for deeper content."
+  },
+  {
+    "id": "sm-29",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Bussin' Kenyan 2025 adaptation?",
+    "choices": ["Fast matatu", "Excellent food", "Good grades", "Club vibes"],
+    "answer": "Excellent food",
+    "explanation": "Localized to street food praise."
+  },
+  {
+    "id": "sm-30",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Sus' Gen Z abbreviation?",
+    "choices": ["Subscribe", "Suspicious", "Super", "Sustainable"],
+    "answer": "Suspicious",
+    "explanation": "Among Us popularized term."
+  },
+  {
+    "id": "sm-31",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "WhatsApp group admin powers 2025?",
+    "choices": ["Mute all", "Remove members", "Pin messages", "All three"],
+    "answer": "All three",
+    "explanation": "Complete group control evolution."
+  },
+  {
+    "id": "sm-32",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "TikTok Kenya algorithm sweet spot?",
+    "choices": ["Long videos", "15-30s engagement", "Lives", "Photos"],
+    "answer": "15-30s engagement",
+    "explanation": "Optimal attention span format."
+  },
+  {
+    "id": "sm-33",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Periodt' emphatic use?",
+    "choices": ["Question", "Final statement", "Pause", "Correction"],
+    "answer": "Final statement",
+    "explanation": "Extra finality period."
+  },
+  {
+    "id": "sm-34",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "Gen Z Kenya social priority?",
+    "choices": ["News", "Entertainment first", "Shopping", "Networking"],
+    "answer": "Entertainment first",
+    "explanation": "Fun dominates all usage."
+  },
+  {
+    "id": "sm-35",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "🔥 with food pic means?",
+    "choices": ["Spicy", "Delicious/bussin", "Burning", "Hot take"],
+    "answer": "Delicious/bussin",
+    "explanation": "Exceptional taste approval."
+  },
+  {
+    "id": "sm-36",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "2025 Kenyan X/Twitter main use?",
+    "choices": ["Memes", "News debates", "Business", "Dating"],
+    "answer": "News debates",
+    "explanation": "Protest coordination hub."
+  },
+  {
+    "id": "sm-37",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'GOAT' acronym stands for?",
+    "choices": [
+      "Greatest Of All Time",
+      "Get Out And Travel",
+      "Good On All Topics",
+      "Growing Older"
+    ],
+    "answer": "Greatest Of All Time",
+    "explanation": "Ultimate achievement recognition."
+  },
+  {
+    "id": "sm-38",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "WhatsApp status limit Kenya 2025?",
+    "choices": ["139", "300", "700", "No limit"],
+    "answer": "700",
+    "explanation": "Extended for quotes/videos."
+  },
+  {
+    "id": "sm-39",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Simp' evolved 2025 meaning?",
+    "choices": ["Smart", "Excessive nice guy", "Simple", "Singer"],
+    "answer": "Excessive nice guy",
+    "explanation": "Overly accommodating behavior."
+  },
+  {
+    "id": "sm-40",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "TikTok duet trends Kenya 2025?",
+    "choices": ["Reactions", "Dances", "Lip sync", "All three"],
+    "answer": "All three",
+    "explanation": "Multi-format interaction boom."
+  },
+  {
+    "id": "sm-41",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Yeet' 2025 comeback use?",
+    "choices": ["Greeting", "Discard forcefully", "Dance", "Food"],
+    "answer": "Discard forcefully",
+    "explanation": "Dramatic rejection/throwing."
+  },
+  {
+    "id": "sm-42",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "Kenyan Gen Z group chat ritual?",
+    "choices": ["Good morning", "Meme forwards", "Location share", "All three"],
+    "answer": "All three",
+    "explanation": "Core WhatsApp traditions."
+  },
+  {
+    "id": "sm-43",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Cap' vs 'No cap' distinction?",
+    "choices": ["Lie vs truth", "Hat vs none", "Limit vs free", "Problem vs fix"],
+    "answer": "Lie vs truth",
+    "explanation": "Core honesty slang pair."
+  },
+  {
+    "id": "sm-44",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "TikTok live gifting Kenya 2025?",
+    "choices": ["Roses only", "Diamonds only", "Both", "None"],
+    "answer": "Both",
+    "explanation": "Monetization explosion."
+  },
+  {
+    "id": "sm-45",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "2025 emerging Kenya platform?",
+    "choices": ["Facebook", "Threads", "LinkedIn", "Pinterest"],
+    "answer": "Threads",
+    "explanation": "Conversational content riser."
+  },
+  {
+    "id": "sm-46",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Snack' 2025 slang for?",
+    "choices": ["Food", "Attractive person", "Video", "Break"],
+    "answer": "Attractive person",
+    "explanation": "Someone visually appealing."
+  },
+  {
+    "id": "sm-47",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Flexing' social media behavior?",
+    "choices": ["Hiding", "Showing off", "Relaxing", "Cooking"],
+    "answer": "Showing off",
+    "explanation": "Wealth/success display."
+  },
+  {
+    "id": "sm-48",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'No thirst' TikTok 2025?",
+    "choices": ["Desperate", "Not seeking attention", "Waterless", "Dry content"],
+    "answer": "Not seeking attention",
+    "explanation": "Not validation desperate."
+  },
+  {
+    "id": "sm-49",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Slay' 2025 perfected meaning?",
+    "choices": ["Fail", "Excel perfectly", "Sleep", "Argue"],
+    "answer": "Excel perfectly",
+    "explanation": "Exceptional performance."
+  },
+  {
+    "id": "sm-50",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "Gen Z Kenya creator economy leader?",
+    "choices": ["Instagram", "TikTok", "YouTube", "X"],
+    "answer": "TikTok",
+    "explanation": "Viral content dominance."
+  },
+  {
+    "id": "sm-51",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Delulu' 2025 romantic context?",
+    "choices": ["Delicious", "Delusional expectations", "Delivery", "Delete"],
+    "answer": "Delusional expectations",
+    "explanation": "Unrealistic hopes humor."
+  },
+  {
+    "id": "sm-52",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "POV TikTok storytelling style?",
+    "choices": ["Third person", "Point of View scenarios", "Opinion only", "Original post"],
+    "answer": "Point of View scenarios",
+    "explanation": "First-person perspective narratives."
+  },
+  {
+    "id": "sm-53",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Finsta' private account purpose?",
+    "choices": ["Public fame", "Personal unfiltered sharing", "Filter testing", "Dance practice"],
+    "answer": "Personal unfiltered sharing",
+    "explanation": "Secondary private Instagram."
+  },
+  {
+    "id": "sm-54",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Ghosting' social media behavior?",
+    "choices": ["Anonymous posting", "Sudden communication cutoff", "Filter use", "Account delete"],
+    "answer": "Sudden communication cutoff",
+    "explanation": "No explanation disappearance."
+  },
+  {
+    "id": "sm-55",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Rizz' charisma measurement?",
+    "choices": ["Rice type", "Romantic attraction skill", "Filter", "Dance"],
+    "answer": "Romantic attraction skill",
+    "explanation": "Charm to attract others."
+  },
+  {
+    "id": "sm-56",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "DM abbreviation universal meaning?",
+    "choices": ["Digital Media", "Direct Message", "Data Management", "Double Meaning"],
+    "answer": "Direct Message",
+    "explanation": "Private user messaging."
+  },
+  {
+    "id": "sm-57",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "TikTok Kenya duet explosion formats?",
+    "choices": ["Reactions only", "Dances only", "All formats", "Lip sync only"],
+    "answer": "All formats",
+    "explanation": "Versatile interaction trend."
+  },
+  {
+    "id": "sm-58",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "2025 Kenyan WhatsApp multimedia forwards?",
+    "choices": ["Text only", "Voice+TikTok+AI images", "Photos only", "Links"],
+    "answer": "Voice+TikTok+AI images",
+    "explanation": "Group chat content evolution."
+  },
+  {
+    "id": "sm-59",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "X/Twitter Kenya 2025 protest role?",
+    "choices": ["Entertainment", "News coordination", "Shopping", "Dating"],
+    "answer": "News coordination",
+    "explanation": "Activism and debate platform."
+  },
+  {
+    "id": "sm-60",
+    "topic": "social-media",
+    "difficulty": "hard",
+    "question": "'Fanum tax' food stealing meme?",
+    "choices": ["Legal tax", "Friend's food theft joke", "Delivery fee", "Streamer sub"],
+    "answer": "Friend's food theft joke",
+    "explanation": "Humorous sharing justification."
+  }
+]

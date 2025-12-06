@@ -1,0 +1,452 @@
+[
+    {
+      "id": "tf-1",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Nairobi traffic worse 2025 than 2020 COVID empty roads",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Availability bias - remember jams, forget ghost town. [web:58]"
+    },
+    {
+      "id": "tf-2",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Humans use only 10% of their brain capacity",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Neuromyth - fMRI shows whole brain active. [web:114]"
+    },
+    {
+      "id": "tf-3",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Goldfish memory lasts exactly 3 seconds",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Months actually - classic anchoring bias. [web:48]"
+    },
+    {
+      "id": "tf-4",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Lightning NEVER strikes same place twice",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Empire State Building 100x/year. [web:48]"
+    },
+    {
+      "id": "tf-5",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Humans share EXACTLY 60% DNA with bananas",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "Non-coding regions overlap massively. [web:48]"
+    },
+    {
+      "id": "tf-6",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Great Wall visible naked eye from space",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Too narrow - astronaut confirmed myth. [web:48]"
+    },
+    {
+      "id": "tf-7",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Octopuses have THREE hearts confirmed",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "2 gills + 1 body circulation. [web:48]"
+    },
+    {
+      "id": "tf-8",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Learning style (visual/auditory) scientifically proven",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Neuromyth - no evidence supports. [web:114]"
+    },
+    {
+      "id": "tf-9",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Kenya 5G FASTER rural than urban average speeds",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "Anchoring bias expects cities faster - Starlink rural wins. [web:58]"
+    },
+    {
+      "id": "tf-10",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Right brain = creative, left = logical proven",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Lateralization oversimplified myth. [web:114]"
+    },
+    {
+      "id": "tf-11",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: We only dream in black and white",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Color dreams normal - B&W TV myth. [web:114]"
+    },
+    {
+      "id": "tf-12",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Sugar makes children hyperactive confirmed",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Expectation bias - placebo effect. [web:114]"
+    },
+    {
+      "id": "tf-13",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Bilingual babies language delayed",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Cognitive advantages actually. [web:114]"
+    },
+    {
+      "id": "tf-14",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Memory like video camera accurate replay",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Reconstructive - fills gaps creatively. [web:114]"
+    },
+    {
+      "id": "tf-15",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Schizophrenia = split personality disorder",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Psychosis not multiple personalities. [web:114]"
+    },
+    {
+      "id": "tf-16",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Opposites attract long-term relationships",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Similarity predicts stability. [web:114]"
+    },
+    {
+      "id": "tf-17",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Venting anger reduces aggression",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Catharsis theory debunked - increases. [web:114]"
+    },
+    {
+      "id": "tf-18",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Most depressed people suicidal",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "2% attempt rate - availability bias. [web:114]"
+    },
+    {
+      "id": "tf-19",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Old people ALWAYS senile",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Stereotype - active 70s/80s normal. [web:114]"
+    },
+    {
+      "id": "tf-20",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Pregnancy brain = permanent IQ loss",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Temporary cognitive shifts reversible. [web:114]"
+    },
+    {
+      "id": "tf-21",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Nairobi equator perfectly centered Kenya",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Northern half larger geography trick. [web:48]"
+    },
+    {
+      "id": "tf-22",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Multitasking increases productivity proven",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Task switching costs 40% efficiency. [web:114]"
+    },
+    {
+      "id": "tf-23",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Eye contact = honesty indicator",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Cultural variation - some avoid respectful. [web:114]"
+    },
+    {
+      "id": "tf-24",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Lie detectors 99% accurate",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "60-70% courtroom inadmissible. [web:114]"
+    },
+    {
+      "id": "tf-25",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Left-handed people creative geniuses",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Correlation not causation myth. [web:114]"
+    },
+    {
+      "id": "tf-26",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Subliminal advertising mind control",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Minimal subconscious effect. [web:114]"
+    },
+    {
+      "id": "tf-27",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Hypnosis = total mind control",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Heightened suggestibility not obedience. [web:114]"
+    },
+    {
+      "id": "tf-28",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Most psychics scientifically validated",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "James Randi debunked repeatedly. [web:114]"
+    },
+    {
+      "id": "tf-29",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Nairobi sharks NEVER attack humans",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "Zero recorded incidents safest beaches. [web:48]"
+    },
+    {
+      "id": "tf-30",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Memory improves eyewitness testimony",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Highly unreliable reconstructive. [web:114]"
+    },
+    {
+      "id": "tf-31",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Alcohol kills MOST brain cells",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Damages connections not neurons. [web:114]"
+    },
+    {
+      "id": "tf-32",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Kenya coffee world's #1 quality 2025",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "SL28/34 auction records confirm. [web:48]"
+    },
+    {
+      "id": "tf-33",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Vaccines cause autism confirmed",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Wakefield fraud retracted Lancet. [web:114]"
+    },
+    {
+      "id": "tf-34",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Matatu hooting banned nationwide 2025",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Cultural sound protected always. [web:58]"
+    },
+    {
+      "id": "tf-35",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Positive thinking cures cancer",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Hope helps NOT treatment substitute. [web:114]"
+    },
+    {
+      "id": "tf-36",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Kenya equator museum exists Timau town",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "Actual monument geography nerd fact. [web:48]"
+    },
+    {
+      "id": "tf-37",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Most dreams black and white only",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Color normal - B&W TV generation myth. [web:114]"
+    },
+    {
+      "id": "tf-38",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Nairobi 'Green City Sun' official nickname",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "Parks + eternal sunshine branding. [web:48]"
+    },
+    {
+      "id": "tf-39",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Lie to children they forget easier",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Childhood amnesia reconstructive too. [web:114]"
+    },
+    {
+      "id": "tf-40",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Kenya camels ONLY Marsabit desert",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Turkana + Isiolo thriving herds. [web:48]"
+    },
+    {
+      "id": "tf-41",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Subliminal messages control shopping",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Minimal subconscious supermarket effect. [web:114]"
+    },
+    {
+      "id": "tf-42",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Stress hormones make smarter decisions",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Cortisol impairs prefrontal cortex. [web:114]"
+    },
+    {
+      "id": "tf-43",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Most old people lonely depressed",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Stereotype - many thriving social. [web:114]"
+    },
+    {
+      "id": "tf-44",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Kenya M-Pesa agent float doubled 2025",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "KSh 20K average transaction boom. [web:58]"
+    },
+    {
+      "id": "tf-45",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Eye reading = instant lie detection",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "NLP pseudoscience debunked. [web:114]"
+    },
+    {
+      "id": "tf-46",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Kenya counties exactly 47 devolved",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "explanation": "2010 Constitution fact. [web:48]"
+    },
+    {
+      "id": "tf-47",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Vaccines overload immune system",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Daily antigens exceed vaccine load. [web:114]"
+    },
+    {
+      "id": "tf-48",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Happiness buys long-term satisfaction",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Hedonic adaptation - temporary boost. [web:114]"
+    },
+    {
+      "id": "tf-49",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Nyawawa Kisumu ghost real spirit",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "Lake whirlpool weather phenomenon. [web:115]"
+    },
+    {
+      "id": "tf-50",
+      "topic": "true-false",
+      "difficulty": "hard",
+      "question": "True or False: Multitasking genius skill proven",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "explanation": "40% efficiency loss task switching. [web:114]"
+    }
+]

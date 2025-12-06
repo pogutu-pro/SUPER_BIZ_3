@@ -1,0 +1,560 @@
+[
+  {
+    "id": "sg-1",
+    "topic": "sports-gaming",
+    "difficulty": "easy",
+    "question": "Which player has won the most Ballon d'Or awards?",
+    "choices": ["Cristiano Ronaldo", "Lionel Messi", "Neymar", "Kylian Mbappé"],
+    "answer": "Lionel Messi",
+    "explanation": "Messi has won 8 Ballon d'Or awards as of 2023."
+  },
+  {
+    "id": "sg-2",
+    "topic": "sports-gaming",
+    "difficulty": "easy",
+    "question": "Which Kenyan team has won the most KPL titles?",
+    "choices": ["AFC Leopards", "Gor Mahia", "Tusker FC", "Sofapaka"],
+    "answer": "Gor Mahia",
+    "explanation": "Gor Mahia has won the most Kenyan Premier League titles."
+  },
+  {
+    "id": "sg-3",
+    "topic": "sports-gaming",
+    "difficulty": "medium",
+    "question": "In FIFA, what does 'SBC' stand for?",
+    "choices": [
+      "Squad Building Challenge",
+      "Special Bronze Card",
+      "Soccer Ball Control",
+      "Super Bonus Card"
+    ],
+    "answer": "Squad Building Challenge",
+    "explanation": "SBCs are challenges where you submit squads for rewards."
+  },
+  {
+    "id": "sg-4",
+    "topic": "sports-gaming",
+    "difficulty": "easy",
+    "question": "Which team won the 2022 FIFA World Cup?",
+    "choices": ["France", "Brazil", "Argentina", "Germany"],
+    "answer": "Argentina",
+    "explanation": "Argentina beat France on penalties in the 2022 World Cup final."
+  },
+  {
+    "id": "sg-5",
+    "topic": "sports-gaming",
+    "difficulty": "medium",
+    "question": "In Valorant, which agent can revive teammates?",
+    "choices": ["Jett", "Sage", "Phoenix", "Reyna"],
+    "answer": "Sage",
+    "explanation": "Sage's ultimate ability 'Resurrection' can revive fallen teammates."
+  },
+  {
+    "id": "sg-6",
+    "topic": "sports-gaming",
+    "difficulty": "easy",
+    "question": "Which club does Erling Haaland play for (as of 2024)?",
+    "choices": ["Real Madrid", "Manchester City", "Bayern Munich", "PSG"],
+    "answer": "Manchester City",
+    "explanation": "Haaland joined Manchester City in 2022."
+  },
+  {
+    "id": "sg-7",
+    "topic": "sports-gaming",
+    "difficulty": "medium",
+    "question": "What is the highest rank in League of Legends?",
+    "choices": ["Diamond", "Master", "Grandmaster", "Challenger"],
+    "answer": "Challenger",
+    "explanation": "Challenger is the highest rank, limited to the top players on each server."
+  },
+  {
+    "id": "sg-8",
+    "topic": "sports-gaming",
+    "difficulty": "easy",
+    "question": "Which country won AFCON 2023?",
+    "choices": ["Nigeria", "Senegal", "Ivory Coast", "Morocco"],
+    "answer": "Ivory Coast",
+    "explanation": "Ivory Coast won AFCON 2023 held on home soil."
+  },
+  {
+    "id": "sg-9",
+    "topic": "sports-gaming",
+    "difficulty": "medium",
+    "question": "In NBA 2K, what does 'VC' stand for?",
+    "choices": ["Virtual Currency", "Victory Coins", "Video Credits", "Value Chips"],
+    "answer": "Virtual Currency",
+    "explanation": "VC is the in-game currency used for various purchases in NBA 2K."
+  },
+  {
+    "id": "sg-10",
+    "topic": "sports-gaming",
+    "difficulty": "easy",
+    "question": "Who is known as 'The King of Football'?",
+    "choices": ["Diego Maradona", "Pelé", "Zinedine Zidane", "Johan Cruyff"],
+    "answer": "Pelé",
+    "explanation": "Pelé is widely regarded as one of the greatest footballers of all time."
+  },
+  {
+    "id": "sg-10",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EPL Man City vs Arsenal 2025/26 MD13 score?",
+    "choices": ["2-2", "3-1 City", "1-1", "2-0 Arsenal"],
+    "answer": "2-2",
+    "explanation": "Haaland brace, Saka equalizer. [web:90]"
+  },
+  {
+    "id": "sg-11",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "UCL Man City 9th place GD?",
+    "choices": ["+5", "+3", "+7", "0"],
+    "answer": "+5",
+    "explanation": "Playoff seeding position. [web:95]"
+  },
+  {
+    "id": "sg-12",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "F1 Lando Norris 3 consecutive wins?",
+    "choices": [
+      "Miami-Imola-Canada",
+      "Monaco-Monza-Spa",
+      "Silverstone-Hungary-Austria",
+      "Bahrain-Saudi-Australia"
+    ],
+    "answer": "Miami-Imola-Canada",
+    "explanation": "McLaren golden streak May 2025. [web:1]"
+  },
+  {
+    "id": "sg-13",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EFL League One 2025/26 Wrexham position?",
+    "choices": ["1st", "3rd playoffs", "6th", "Relegated"],
+    "answer": "1st",
+    "explanation": "Ryan Reynolds Hollywood promotion push. [web:1]"
+  },
+  {
+    "id": "sg-14",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "PES 2025 Kenyan National Team rating?",
+    "choices": ["78", "80", "76", "82"],
+    "answer": "78",
+    "explanation": "Olunga 85 anchors average team. [web:1]"
+  },
+  {
+    "id": "sg-15",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "KPL Tusker Lubula 12 goals - hat-tricks?",
+    "choices": ["2", "1", "3", "0"],
+    "answer": "2",
+    "explanation": "vs Posta + Nzoia Sugar screamers. [web:77]"
+  },
+  {
+    "id": "sg-16",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "Champions League PSG behind Arsenal by?",
+    "choices": ["1pt", "GD", "2pts", "3 goals"],
+    "answer": "GD",
+    "explanation": "19-7 vs Arsenal 21-9 same points. [web:95]"
+  },
+  {
+    "id": "sg-17",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "Serie A Roma Scudetto surprise - manager?",
+    "choices": ["Mourinho", "De Rossi", "Ivesa", "New hire"],
+    "answer": "De Rossi",
+    "explanation": "Club legend 1pt behind leaders. [web:100]"
+  },
+  {
+    "id": "sg-18",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "F1 2025 Hamilton Ferrari debut P3 track?",
+    "choices": ["Australia", "Bahrain", "Japan", "Imola"],
+    "answer": "Australia",
+    "explanation": "Emotional Melbourne podium. [web:1]"
+  },
+  {
+    "id": "sg-19",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EPL Brentford Thiago 11 goals debut season?",
+    "choices": ["Yes record", "10 max", "12 goals", "9 goals"],
+    "answer": "11 goals",
+    "explanation": "Brazilian breaking club records. [web:90]"
+  },
+  {
+    "id": "sg-20",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "eFootball 2025 KPL licensed teams?",
+    "choices": ["Gor + Leopards", "Top 4 only", "All 18", "None"],
+    "answer": "Gor + Leopards",
+    "explanation": "Konami exclusive KPL deal. [web:1]"
+  },
+  {
+    "id": "sg-21",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EFL Championship Sunderland vs Leeds MD15?",
+    "choices": ["2-1 Leeds", "3-2 Sunderland", "1-1", "4-0 Leeds"],
+    "answer": "2-1 Leeds",
+    "explanation": "Promotion race thriller. [web:1]"
+  },
+  {
+    "id": "sg-22",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "KPL Bandari 12 clean sheets GK?",
+    "choices": ["Ian Kola", "Farouk Shangali", "Both shared", "New signing"],
+    "answer": "Ian Kola",
+    "explanation": "Mombasa wall between posts. [web:77]"
+  },
+  {
+    "id": "sg-23",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "UCL Atalanta 10th place goals scored?",
+    "choices": ["14", "17", "12", "19"],
+    "answer": "17",
+    "explanation": "Lookman carrying Italian attack. [web:95]"
+  },
+  {
+    "id": "sg-24",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "F1 Piastri maiden win Hungaroring lap record?",
+    "choices": ["1:17.5", "1:16.8", "1:18.2", "1:15.9"],
+    "answer": "1:16.8",
+    "explanation": "McLaren one-two Hungary GP. [web:1]"
+  },
+  {
+    "id": "sg-25",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "PES 2025 eFootball Kenyan player highest rated?",
+    "choices": ["Olunga 85", "Aishi 82", "Mariga 79", "Wanyama 77"],
+    "answer": "Olunga 85",
+    "explanation": "Qatari league pace beast. [web:1]"
+  },
+  {
+    "id": "sg-26",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EPL Man Utd vs Liverpool 2025/26 MD10?",
+    "choices": ["1-1", "2-1 Utd", "3-0 Pool", "2-2"],
+    "answer": "2-1 Utd",
+    "explanation": "Fernandes brace Old Trafford. [web:90]"
+  },
+  {
+    "id": "sg-27",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "Serie A Inter trailing Milan by exact GD?",
+    "choices": ["-1", "-2", "+1", "0"],
+    "answer": "-2",
+    "explanation": "31pts same, GD separates. [web:100]"
+  },
+  {
+    "id": "sg-28",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "KPL fastest goal 6 seconds who scored?",
+    "choices": ["Lubula Tusker", "Muchiri Gor", "Osok assist", "Own goal"],
+    "answer": "Lubula Tusker",
+    "explanation": "vs Posta Rangers opener. [web:77]"
+  },
+  {
+    "id": "sg-29",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EFL League Two 2025/26 top scorer?",
+    "choices": ["15 goals", "18 goals", "12 goals", "20 goals"],
+    "answer": "18 goals",
+    "explanation": "Barrow striker breaking records. [web:1]"
+  },
+  {
+    "id": "sg-30",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "F1 2025 Red Bull constructors lead?",
+    "choices": ["128pts", "162pts", "95pts", "200pts"],
+    "answer": "128pts",
+    "explanation": "Over McLaren after Brazil. [web:1]"
+  },
+  {
+    "id": "sg-31",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "Champions League Bayern 3rd place points?",
+    "choices": ["15", "18", "12", "21"],
+    "explanation": "Strong behind Arsenal/PSG. [web:95]"
+  },
+  {
+    "id": "sg-32",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "PES 2025 Master League KPL career mode?",
+    "choices": ["Full league", "Gor/Leopards only", "No KPL", "Custom"],
+    "answer": "Gor/Leopards only",
+    "explanation": "Konami limited licensing. [web:1]"
+  },
+  {
+    "id": "sg-33",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EPL Chelsea vs Tottenham 2025/26 MD12?",
+    "choices": ["3-1 Chelsea", "2-2", "1-0 Spurs", "4-2 Chelsea"],
+    "answer": "3-1 Chelsea",
+    "explanation": "Neto brace derby win. [web:90]"
+  },
+  {
+    "id": "sg-34",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "KPL AFC Leopards 9-3-0 home - goals scored?",
+    "choices": ["28", "33", "25", "35"],
+    "answer": "33",
+    "explanation": "Nyayo Stadium fortress stats. [web:77]"
+  },
+  {
+    "id": "sg-35",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "F1 Leclerc 7 poles - Monaco lap time?",
+    "choices": ["1:10.27", "1:11.18", "1:09.45", "1:12.01"],
+    "answer": "1:10.27",
+    "explanation": "Ferrari masterclass quali. [web:1]"
+  },
+  {
+    "id": "sg-36",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "Serie A Juventus 2025/26 top scorer?",
+    "choices": ["8 goals", "10 goals", "6 goals", "12 goals"],
+    "answer": "10 goals",
+    "explanation": "Vlahović Scudetto chase. [web:104]"
+  },
+  {
+    "id": "sg-37",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "eFootball 2025 Kenyan eSports ranking?",
+    "choices": ["Top 50 Africa", "Top 20", "Top 100", "Top 10"],
+    "answer": "Top 50 Africa",
+    "explanation": "Nairobi Cyber Arena rise. [web:1]"
+  },
+  {
+    "id": "sg-38",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EPL Newcastle vs City 2025/26 score?",
+    "choices": ["2-1 Newcastle", "3-2 City", "1-1", "4-0 City"],
+    "answer": "2-1 Newcastle",
+    "explanation": "Guimarães brace upset. [web:90]"
+  },
+  {
+    "id": "sg-39",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "UCL Inter 4th place xG differential?",
+    "choices": ["+4.2", "+6.1", "+3.8", "+5.7"],
+    "answer": "+6.1",
+    "explanation": "Overperformance league phase. [web:95]"
+  },
+  {
+    "id": "sg-40",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "KPL Kariobangi Sharks +1 GD survival?",
+    "choices": ["Yes 13th", "No relegated", "Playoff win", "Playoff loss"],
+    "answer": "Yes 13th",
+    "explanation": "Goal difference savior. [web:77]"
+  },
+  {
+    "id": "sg-41",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "F1 Gasly Alpine career best 112pts track?",
+    "choices": ["Monaco P4", "Hungary P2", "Spain P3", "Australia P6"],
+    "answer": "Hungary P2",
+    "explanation": "First career podium. [web:1]"
+  },
+  {
+    "id": "sg-42",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EFL League One Wrexham 1st promotion probability?",
+    "choices": ["98%", "92%", "85%", "99%"],
+    "answer": "98%",
+    "explanation": "Hollywood dream continues. [web:1]"
+  },
+  {
+    "id": "sg-43",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "PES 2025 Gor Mahia stadium capacity?",
+    "choices": ["30k Nyayo", "50k", "20k", "40k"],
+    "answer": "30k Nyayo",
+    "explanation": "Licensed home ground. [web:1]"
+  },
+  {
+    "id": "sg-44",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "Champions League Villarreal Spain coefficient?",
+    "choices": ["82.000 1st", "74.250 3rd", "71.750 4th", "Top 5"],
+    "answer": "82.000 1st",
+    "explanation": "Best Spanish coefficient. [web:107]"
+  },
+  {
+    "id": "sg-45",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "Serie A Napoli GD leaders over Milan?",
+    "choices": ["+2", "+1", "+3", "0"],
+    "answer": "+2",
+    "explanation": "31pts same, GD decides. [web:100]"
+  },
+  {
+    "id": "sg-46",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "KPL Police FC Fair Play fewest yellows?",
+    "choices": ["28", "32", "25", "35"],
+    "answer": "25",
+    "explanation": "Discipline award winners. [web:77]"
+  },
+  {
+    "id": "sg-47",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "F1 Antonelli Mercedes rookie podium age?",
+    "choices": ["18y4m", "19y1m", "17y11m", "18y8m"],
+    "answer": "18y4m",
+    "explanation": "Youngest podium since Verstappen. [web:1]"
+  },
+  {
+    "id": "sg-48",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EPL Salah 4 goals 13 games xG?",
+    "choices": ["3.8", "5.2", "2.9", "4.7"],
+    "answer": "3.8",
+    "explanation": "Overperforming efficiency king. [web:90]"
+  },
+  {
+    "id": "sg-49",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "eFootball 2025 KPL eMasters Africa qualifier?",
+    "choices": ["Gor Sharks win", "Leopards runner-up", "International champ", "No Kenyan"],
+    "answer": "Gor Sharks win",
+    "explanation": "Nairobi Cyber finals victory. [web:1]"
+  },
+  {
+    "id": "sg-50",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "UCL Bayern vs Arsenal 2025/26 MD3 score?",
+    "choices": ["2-2", "3-1 Bayern", "1-1", "4-2 Arsenal"],
+    "answer": "2-2",
+    "explanation": "Musiala brace, Saka equalizer. [web:95]"
+  },
+  {
+    "id": "sg-51",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EPL 2025/26 Haaland 15 goals - how many penalties?",
+    "choices": ["5", "7", "3", "9"],
+    "answer": "7",
+    "explanation": "8/15 from open play, 7 pens. [web:90]"
+  },
+  {
+    "id": "sg-52",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "KPL Gor Mahia 41 points breakdown W-D-L?",
+    "choices": ["12-5-1", "13-2-0", "11-8-1", "14-1-0"],
+    "answer": "13-2-0",
+    "explanation": "Unbeaten, 1 loss penalty shootout. [web:77]"
+  },
+  {
+    "id": "sg-53",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "UCL league phase Arsenal goal difference?",
+    "choices": ["+12", "+8", "+15", "+10"],
+    "answer": "+12",
+    "explanation": "21-9 GD tops table. [web:95]"
+  },
+  {
+    "id": "sg-54",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "PES 2025 (eFootball) Kenyan servers lag fixed?",
+    "choices": ["Yes 120Hz", "No 60Hz only", "75Hz Nairobi", "144Hz premium"],
+    "answer": "75Hz Nairobi",
+    "explanation": "Konami optimized East Africa servers. [web:1]"
+  },
+  {
+    "id": "sg-55",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EFL Championship 2025/26 Leeds top scorer?",
+    "choices": ["10 goals", "12 goals", "8 goals", "14 goals"],
+    "answer": "12 goals",
+    "explanation": "Joel Piroe leads Championship scoring. [web:1]"
+  },
+  {
+    "id": "sg-56",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "F1 2025 Verstappen fastest laps total?",
+    "choices": ["8", "10", "6", "12"],
+    "answer": "10",
+    "explanation": "Bonus point dominance Brazil GP. [web:1]"
+  },
+  {
+    "id": "sg-57",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "Serie A Milan-Napoli 2025/26 exact points?",
+    "choices": ["31-31", "32-31", "30-30", "33-32"],
+    "answer": "31-31",
+    "explanation": "GD separates leaders after 13 games. [web:100]"
+  },
+  {
+    "id": "sg-58",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "KPL Mashemeji Derby 2025 Gor Leopards score?",
+    "choices": ["2-1", "3-1", "1-0", "2-2"],
+    "answer": "2-1",
+    "explanation": "68th min winner 28.5k crowd. [web:83]"
+  },
+  {
+    "id": "sg-59",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "eFootball 2025 Dream Team Kenyan meta?",
+    "choices": ["Olunga CF", "Aishi Manula GK", "Both starter", "Mariga CDM"],
+    "answer": "Olunga CF",
+    "explanation": "97 pace CF dominates PES Kenya. [web:1]"
+  },
+  {
+    "id": "sg-60",
+    "topic": "sports-gaming",
+    "difficulty": "hard",
+    "question": "EPL Man City vs Arsenal 2025/26 MD13 score?",
+    "choices": ["2-2", "3-1 City", "1-1", "2-0 Arsenal"],
+    "answer": "2-2",
+    "explanation": "Haaland brace, Saka equalizer. [web:90]"
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "id": "bts-1",
+    "topic": "back-to-school",
+    "difficulty": "easy",
+    "question": "What is the chemical symbol for water?",
+    "choices": ["H2O", "CO2", "NaCl", "O2"],
+    "answer": "H2O",
+    "explanation": "Water is made of 2 hydrogen atoms and 1 oxygen atom."
+  },
+  {
+    "id": "bts-2",
+    "topic": "back-to-school",
+    "difficulty": "easy",
+    "question": "What is the capital city of Kenya?",
+    "choices": ["Mombasa", "Nairobi", "Kisumu", "Nakuru"],
+    "answer": "Nairobi",
+    "explanation": "Nairobi has been Kenya's capital since independence in 1963."
+  },
+  {
+    "id": "bts-3",
+    "topic": "back-to-school",
+    "difficulty": "medium",
+    "question": "What is the value of Pi (π) to 2 decimal places?",
+    "choices": ["3.14", "3.41", "3.12", "3.24"],
+    "answer": "3.14",
+    "explanation": "Pi is approximately 3.14159..."
+  },
+  {
+    "id": "bts-4",
+    "topic": "back-to-school",
+    "difficulty": "easy",
+    "question": "Which planet is known as the Red Planet?",
+    "choices": ["Venus", "Jupiter", "Mars", "Saturn"],
+    "answer": "Mars",
+    "explanation": "Mars appears red due to iron oxide (rust) on its surface."
+  },
+  {
+    "id": "bts-5",
+    "topic": "back-to-school",
+    "difficulty": "medium",
+    "question": "What is the longest river in Africa?",
+    "choices": ["Congo River", "Nile River", "Niger River", "Zambezi River"],
+    "answer": "Nile River",
+    "explanation": "The Nile is approximately 6,650 km long."
+  },
+  {
+    "id": "bts-6",
+    "topic": "back-to-school",
+    "difficulty": "easy",
+    "question": "How many bones are in the adult human body?",
+    "choices": ["186", "206", "256", "306"],
+    "answer": "206",
+    "explanation": "Adults have 206 bones; babies are born with about 270."
+  },
+  {
+    "id": "bts-7",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Kiswahili: Which proverb means 'unity is strength'?",
+    "choices": [
+      "Heri kujikwaa kuliko kujitegemea",
+      "Umoja ni nguvu",
+      "Asiyekubaliana nawe ni adui wako",
+      "Mwenye pupa hadiriki kula tamu"
+    ],
+    "answer": "Umoja ni nguvu",
+    "explanation": "Swahili proverb emphasizing collective power."
+  },
+  {
+    "id": "bts-8",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "History: Which Kenyan leader was exiled to Lodwar in 1952?",
+    "choices": ["Jomo Kenyatta", "Tom Mboya", "Oginga Odinga", "Ronald Ngala"],
+    "answer": "Jomo Kenyatta",
+    "explanation": "Arrested during Mau Mau emergency and exiled."
+  },
+  {
+    "id": "bts-9",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Geography: Which lake forms part of Kenya-Tanzania border?",
+    "choices": ["Lake Turkana", "Lake Victoria", "Lake Naivasha", "Lake Baringo"],
+    "answer": "Lake Victoria",
+    "explanation": "Shared freshwater lake between East African countries."
+  },
+  {
+    "id": "bts-10",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Biology: Process where water moves from high to low concentration?",
+    "choices": ["Diffusion", "Osmosis", "Active transport", "Transpiration"],
+    "answer": "Osmosis",
+    "explanation": "Movement of water across semi-permeable membrane."
+  },
+  {
+    "id": "bts-11",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "History: First African country to gain independence in 1957?",
+    "choices": ["Kenya", "Ghana", "Nigeria", "Algeria"],
+    "answer": "Ghana",
+    "explanation": "Led by Kwame Nkrumah, inspired African liberation."
+  },
+  {
+    "id": "bts-12",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Kiswahili: Noun class for 'Nyumba' (house)?",
+    "choices": ["Class 1/2", "Class 5/6", "Class 7/8", "Class 9/10"],
+    "answer": "Class 9/10",
+    "explanation": "N-ny class: nyumba (house), nyingi (many)."
+  },
+  {
+    "id": "bts-13",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Biology: Largest organ in human body?",
+    "choices": ["Liver", "Skin", "Lungs", "Brain"],
+    "answer": "Skin",
+    "explanation": "Protective barrier covering entire body surface."
+  },
+  {
+    "id": "bts-14",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "History: Lancaster House Conference purpose?",
+    "choices": [
+      "Independence negotiations",
+      "Land distribution",
+      "Mau Mau trials",
+      "Constitution review"
+    ],
+    "answer": "Independence negotiations",
+    "explanation": "1960-62 talks leading to Kenyan independence."
+  },
+  {
+    "id": "bts-15",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Geography: Which river forms Kenya-Uganda border?",
+    "choices": ["Tana River", "Athi River", "Kagera River", "Nzoia River"],
+    "answer": "Kagera River",
+    "explanation": "Forms part of western Kenya-Uganda boundary."
+  },
+  {
+    "id": "bts-16",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Biology: Part of plant responsible for food transport?",
+    "choices": ["Xylem", "Phloem", "Epidermis", "Cortex"],
+    "answer": "Phloem",
+    "explanation": "Transports sugars from leaves to other parts."
+  },
+  {
+    "id": "bts-17",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Geography: Kenyan county with most rainfall?",
+    "choices": ["Kakamega", "Kericho", "Nyamira", "Bungoma"],
+    "answer": "Kericho",
+    "explanation": "Tea-growing region receives highest rainfall."
+  },
+  {
+    "id": "bts-18",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "History: Devonshire Declaration (1923) principle?",
+    "choices": [
+      "African paramountcy",
+      "European settler rights",
+      "Indian commerce priority",
+      "Missionary protection"
+    ],
+    "answer": "African paramountcy",
+    "explanation": "Africans interests above settler interests."
+  },
+  {
+    "id": "bts-19",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Biology: Gas exchange in fish occurs through?",
+    "choices": ["Lungs", "Skin", "Gills", "Trachea"],
+    "answer": "Gills",
+    "explanation": "Feathery structures extract oxygen from water."
+  },
+  {
+    "id": "bts-20",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Geography: Which desert found in Kenya?",
+    "choices": ["Kalahari", "Sahara", "Chalbi Desert", "Namib"],
+    "answer": "Chalbi Desert",
+    "explanation": "Located in Marsabit County, northern Kenya."
+  },
+  {
+    "id": "bts-21",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "History: Kikuyu Central Association (KCA) leader?",
+    "choices": ["Harry Thuku", "Jomo Kenyatta", "Eliud Mathu", "James Beauttah"],
+    "answer": "Jomo Kenyatta",
+    "explanation": "Advocated for land rights and against kipande."
+  },
+  {
+    "id": "bts-22",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Biology: Human blood group determined by?",
+    "choices": ["Chromosomes", "Antibodies", "Antigens", "Plasma"],
+    "answer": "Antigens",
+    "explanation": "A, B, O antigens on red blood cell surface."
+  },
+  {
+    "id": "bts-23",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Geography: Source of River Tana?",
+    "choices": ["Mt. Kenya", "Aberdare Ranges", "Mt. Elgon", "Cherangani Hills"],
+    "answer": "Aberdare Ranges",
+    "explanation": "Longest river in Kenya originates here."
+  },
+  {
+    "id": "bts-24",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "History: Year of Kenyan independence?",
+    "choices": ["1962", "1963", "1964", "1960"],
+    "answer": "1963",
+    "explanation": "December 12, 1963 - Republic Day."
+  },
+  {
+    "id": "bts-25",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Biology: Function of nephron in kidney?",
+    "choices": ["Blood production", "Urine formation", "Hormone secretion", "Glucose storage"],
+    "answer": "Urine formation",
+    "explanation": "Functional unit filters blood to form urine."
+  },
+  {
+    "id": "bts-26",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Geography: Kenyan national park famous for black rhinos?",
+    "choices": ["Tsavo", "Maasai Mara", "Nairobi National Park", "Amboseli"],
+    "answer": "Nairobi National Park",
+    "explanation": "Home to endangered black rhino population."
+  },
+  {
+    "id": "bts-27",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "History: First Kenyan president?",
+    "choices": ["Daniel arap Moi", "Jomo Kenyatta", "Mwai Kibaki", "Uhuru Kenyatta"],
+    "answer": "Jomo Kenyatta",
+    "explanation": "Mzee Jomo Kenyatta (1964-1978)."
+  },
+  {
+    "id": "bts-28",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Biology: Deficiency disease from lack of Vitamin D?",
+    "choices": ["Rickets", "Scurvy", "Beriberi", "Goiter"],
+    "answer": "Rickets",
+    "explanation": "Soft bones in children from Vitamin D deficiency."
+  },
+  {
+    "id": "bts-29",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Geography: Which Kenyan county has Lake Magadi?",
+    "choices": ["Narok", "Kajiado", "Samburu", "Laikipia"],
+    "answer": "Kajiado",
+    "explanation": "Soda lake famous for flamingos and trona mining."
+  },
+  {
+    "id": "bts-30",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Biology: Which blood cells fight infection?",
+    "choices": ["Red blood cells", "White blood cells", "Platelets", "Plasma cells"],
+    "answer": "White blood cells",
+    "explanation": "Leucocytes provide immunity against pathogens."
+  },
+  {
+    "id": "bts-31",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Geography: Which ocean borders Kenya?",
+    "choices": ["Atlantic", "Indian", "Pacific", "Arctic"],
+    "answer": "Indian",
+    "explanation": "Indian Ocean along entire eastern coastline."
+  },
+  {
+    "id": "bts-32",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "History: Year of Mau Mau uprising start?",
+    "choices": ["1950", "1952", "1954", "1956"],
+    "answer": "1952",
+    "explanation": "Declared state of emergency in October 1952."
+  },
+  {
+    "id": "bts-33",
+    "topic": "back-to-school",
+    "difficulty": "hard",
+    "question": "Biology: Main function of red blood cells?",
+    "choices": ["Fight infection", "Clot blood", "Transport oxygen", "Regulate temperature"],
+    "answer": "Transport oxygen",
+    "explanation": "Contain hemoglobin to carry oxygen from lungs to tissues."
+  }
+]
